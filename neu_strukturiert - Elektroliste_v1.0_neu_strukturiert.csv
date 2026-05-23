@@ -1,0 +1,2151 @@
+ID,Maße LxBxH,Name,Anzahl,Preis,Versandkosten,Gesamt Preis,Betriebszeiten,Watt Leistung,Bechriftung,Verbrauch Winter Wh/Tag,Wh/Tag ohne Agregat,Planungs-/Prüfhinweis,Link,Hinweis,,Einbauort,Gewicht in g,Gewicht gesamt KG,,,,,,,Händler,Bestellung,Status,Hersteller Art.-Nr.,EAN
+1.0,,Canter_7C18,,,,"25968,86984",,,#REF!,#REF!,#REF!,,,,,,,,,,,,,,,,,,
+1.0.1,,Fzg_ID 4858,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.2,,Inserat_ID A207-87-407,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.3,,Update_Datum 19.12.2025,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.4,,Radstand 4300,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.5,,LBW_Traglast 1000 kg,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.6,,LBW_Hubhoehe 1800 mm,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.9,6060,Koffer_Länge,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.10,2470,Koffer_Breite,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.11,2430,Koffer_Hoehe,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.12,50,Koffer_Wandstärke,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.13,50,Koffer_Bodenstärke,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.14,50,Koffer_Deckenstärke,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.0.20,,,,,,,,,,,,,,,,,,#REF!,,,,,,,,,,,
+1.1,,Erdungspunkt PE Installation,,,,,,,,,,Planung erl.,,Erdungspunkt dauerhaft zugänglich setzen. ,,Fahrzeugrahmen,0,0,,,,,,,,,,,
+1.1.1,,"Sechskantschrauben, Stahl verzinkt, M8 x 40, 100er Pack",1,"11,55",,"11,55",,,,,,Planung erl.,https://www.hornbach.de/p/sechskantschraube-o-schaft-din-933-m8x40-mm-galv-verzinkt-100-stueck/5217635/,"Schraubenkopf gegen Fahrzeugrahmen, vorhandene Löcher im Fahrzeugrahmen benutzen",,Fahrzeugrahmen,25,"0,025",,,,,,,,,,,
+1.1.2,,Fahrzeugrahmen,0,0,,0,,,,,,Planung erl.,,Fahrzeugrahmen – blank geschliffen (Lack/Beschichtung vollständig entfernt!),,Fahrzeugrahmen,0,0,,,,,,,,,,,
+1.1.3,,Ettinger Kontaktscheibe M8 100 Stück,1,"13,57","8,21","21,78",,,,,,,https://www.buerklin.com/de/p/ettinger/muttern-scheiben-ringe/003-20-081/16H9832/,gezackte Seite zum Rahmen,,,,,,,,,,,,,,,
+1.1.4,,Masselkabel gelb grün (PE) DIN EN 60228 DIN 72551 16mm² vorkonfektioniert mit Kabelschuh auf Massepunkt,1,"8,67","4,9","13,57",,,,,,,https://basba.de/kabel-fur-potentialausgleich-2m-16qmm-grun-gelb-mit-m8-osen.html,"Länge vorkonfektioniert: 1,5 m Zielwert maximal Aderenendhülse Verwenden",,,,,,,,,,,,,,,
+1.1.5,,Aderendhülsen 16mm²  ,3,"0,2",,"0,6",,,,,,,https://www.reichelt.com/de/de/shop/produkt/aderendhuelse_16_0_mm_blau-425468?utm_source=chatgpt.com&country=de&CCTYPE=private&LANGUAGE=de#closemodal,,,,,,,,,,,,,,,,
+1.1.6,,"Masselkabel gelb grün (PE) DIN EN 60228 DIN 72551 10mm² auf Multiplus, AC-Verteilung",10,"1,99",,"19,9",,,,,,Planung erl.,https://www.obi.de/p/1614072/aderleitung-h07v-k-10-mm-gruen-gelb-meterware,"Ausführung: einseitig M8-Rohrkabelschuh für Rahmenpunkt, andere Seite offen zum Erdungspunkt auf eine der 7 Leitungsklemmen der OBO 1809",,Fahrzeugrahmen,300,3,,,,,,,,,,,
+1.1.7,,Aderendhülsen isoliert 10mm² 100er Pack ,1,"4,5",,"4,5",,,,,,,https://www.reichelt.de/de/de/shop/produkt/aderendhuelsen_10_mm_rot_100_st_-332529,,,,,,,,,,,,,,,,
+1.1.8,,"Masselkabel gelb grün (PE) DIN EN 60228 DIN 72551 6mm² Solar PV, CEE Landstrom Dose, MPPT Gehäuse ",20,"1,26","5,9","31,1",,,,,,,https://www.elektromaterial.eu/erdungsmaterial/1614/meterware-verdrahtungsleitung-h07v-k-6-mm2-gruen/gelb,,,,,,,,,,,,,,,,
+1.1.9,,"Aderendhülsen-isoliert 6,0mm² 100er Pack ",1,"1,99",,"1,99",,,,,,,https://www.reichelt.de/de/de/shop/produkt/100er_pack_aderendhuelsen-isoliert_6_0mm_-24722,,,,,,,,,,,,,,,,
+1.1.10,,"Aderendhülsen-Set isoliert, 400 Stück, 0,5 - 2,5 mm²",1,"5,55",,"5,55",,,,,,,"https://www.reichelt.de/de/de/shop/suche/Aderendh%C3%BClsen-Set%20isoliert,%20400%20St%C3%BCck,%200,5%20-%202,5%20mm%C2%B2?GROUPINDEX=0&search=Aderendh%C3%BClsen-Set+isoliert%2C+400+St%C3%BCck%2C+0%2C5+-+2%2C5+mm%C2%B2",,,,,,,,,,,,,,,,
+1.1.11,,Schrumpfschlauch Set 108 Stück farbig,1,"2,7",,"2,7",,,,,,,https://www.reichelt.de/de/de/shop/produkt/schrumpfschlauch_set_108_stueck_farbig-364246,,,,,,,,,,,,,,,,
+1.1.12,,Unterlegscheibe DIN 9021 (breit),1,"1,99",,"1,99",,,,,,,https://www.reichelt.de/de/de/shop/produkt/unterlegscheibe_stahl_verzinkt_m8_aussendurchmesser_24mm_100_stue-433797,,,,,,,,,,,,,,,,
+1.1.13,,Mutter verzinkt M8,1,"5,1",,"5,1",,,,,,Planung erl.,https://www.reichelt.de/de/de/shop/produkt/sechskantmuttern_m8_100_stueck-65800,20–25 Nm Anzugsmoment,,Fahrzeugrahmen,4,"0,004",,,,,,,,,,,
+1.1.14,,Mutter DIN 985 verzinkt M8 selbstsich ,1,"6,55",,"6,55",,,,,,Planung erl.,https://www.reichelt.de/de/de/shop/suche/Mutter%20DIN%20985%20verzinkt%20M8?GROUPINDEX=0&search=Mutter+DIN+985+verzinkt+M8,max. 5–8 Nm Anzugsmoment,,Fahrzeugrahmen,4,"0,004",,,,,,,,,,,
+1.1.15,,OBO Bettermann 5015073 Potentialausgleichschiene 7x25mm² 1809,1,"5,95","6,9","12,85",,,,,,,https://www.elektro-wandelt.de/OBO-Bettermann-5015073-Potentialausgleichschiene-7x25mm-1809.html,"ZENTRALE PE-/PA-SCHIENE INNEN
+        │
+        ├── PV-PA vom Dach: 6 mm² sehr kurz verifiziert 
+        ├── CEE-PE: 6 mm² bei 32 A
+        ├── MultiPlus-II PE/Gehäuse: 10 mm²
+        ├── Chassis-Erdungspunkt 16 mm²
+        ├── AC-Verteilung PE-Zuleitung: 10 mm²
+        ├── Diesel Generator bis 32 A 6 mm²
+        └── MPPT-Gehäuse: 6 mm²
+       ",,,,,,,,,,,,,,,
+1.1.16,,Elektrische Prüfung / Dokumentation,,,,,,,,,,,,". Anlage vollständig spannungsfrei machen.
+2. Landstrom abziehen.
+3. MultiPlus ausschalten.
+4. Batterie-Hauptschütz öffnen.
+5. PV trennen.
+6. Generator trennen.
+7. Spannungsfreiheit prüfen.
+8. Multimeter auf Ohm / niedrigen Widerstandsbereich stellen.
+9. Messleitungen kurzschließen und Eigenwiderstand der Messleitungen notieren.
+10. Messwert später um diesen Eigenwiderstand korrigieren.
+
+Beispiel:
+
+Messleitungen kurzgeschlossen: 0,18 Ω
+Gemessener Wert PE-Schiene → Chassis: 0,24 Ω
+Korrigierter Wert: 0,24 Ω - 0,18 Ω = 0,06 Ω
+Messpunkte
+
+Messen zwischen:
+
+Von                                      Nach
+
+PE-Kontakt CEE-Einspeisung              Massepunkt Karosserie
+PE-Schiene AC-Verteilung                 Massepunkt Karosserie
+PE jeder 230-V-Steckdose                 Massepunkt Karosserie
+MultiPlus-Gehäuse / PE                   Massepunkt Karosserie
+Metallgehäuse fest eingebauter Geräte    PE-Schiene / Massepunkt
+PV-Unterkonstruktion / Modulrahmen       PE-/PA-Schiene / Massepunkt
+MPPT-Gehäuse                             PE-/PA-Schiene / Massepunkt
+Bewertung der Multimeter-Vorprüfung
+
+Es gibt keinen pauschalen VDE-Grenzwert wie „immer 0,1 Ω“. Der zulässige Wert wird aus Leitungslänge, Querschnitt und Übergangswiderständen bewertet. Fachquellen zur DIN VDE 0100-600 erklären ausdrücklich, dass die Norm keine festen Höchstwerte nennt; der Prüfer muss den Wert anhand Leitungslänge, Querschnitt und Übergangswiderständen beurteilen.
+
+Für dein Wohnmobil als Praxisziel bei der Multimeter-Vorprüfung:
+
+PE-Schiene → Karosserie-Massepunkt:
+möglichst < 0,05 Ω nach Abzug der Messleitungswiderstände
+
+PE-Steckdose → Karosserie-Massepunkt:
+meist < 0,10–0,30 Ω, abhängig von Leitungslänge
+
+MultiPlus-Gehäuse → Karosserie-Massepunkt:
+möglichst < 0,05 Ω nach Abzug der Messleitungswiderstände
+
+PV-Unterkonstruktion → PE-/PA-Schiene:
+möglichst niedrig und stabil; kein schwankender Wackelkontakt
+
+Wenn du am Hauptmassepunkt schon 0,2–0,5 Ω misst, ist das für einen zentralen Massepunkt schlecht. Dann Verbindung öffnen, Kontaktflächen prüfen, reinigen, neu verpressen/verschrauben und erneut messen.
+
+Wichtig
+
+Diese Multimeter-Messung ist nur eine Plausibilitätsprüfung.
+Die finale Prüfung muss mit einem Installationstester/VDE-Tester mit Rlow/RPE-Funktion und mindestens 200 mA Prüfstrom erfolgen.
+
+2. Benötigte Messgeräte
+Für deine eigene Vorprüfung
+
+Du kannst verwenden:
+
+- gutes Digitalmultimeter
+- Messleitungen mit sauberen Spitzen / Krokoklemmen
+- Millivolt-Messbereich
+- Ohm-Messbereich
+- akustischer Durchgangsprüfer nur als Zusatz
+- optional DC-Zangenamperemeter
+
+Der Durchgangspiepser allein reicht nicht, weil er nur zeigt:
+
+Verbindung vorhanden / nicht vorhanden
+
+Er zeigt nicht zuverlässig:
+
+- Übergangswiderstand
+- Belastbarkeit der Verbindung
+- Fehler unter Strom
+- VDE-konforme Schutzleiterdurchgängigkeit
+Für die finale Prüfung
+
+Benötigt wird weiterhin:
+
+- Installationstester / VDE-Tester mit Rlow / RPE-Messung
+- Prüfstrom mindestens 200 mA
+- Messleitungsnullung / Kompensation
+- RCD/FI-Prüffunktion
+- Isolationsmessung
+- Schleifenimpedanz / Netzinnenwiderstand
+3. DC-Massepunkt prüfen
+
+Für den 48-V-DC-Teil reicht ein 200-mA-PE-Test allein nicht aus. Der zeigt nur „Verbindung vorhanden“, aber nicht, ob die Verbindung hohe Fehlerströme und Betriebsströme sauber tragen kann.
+
+3.1 Vorprüfung mit Multimeter
+
+Mit dem Multimeter kannst du den DC-Massepunkt auf Durchgang und Spannungsabfall unter Last prüfen.
+
+Messen zwischen:
+
+Von                                      Nach
+
+Lynx Minus / Systemminus nach REC-Shunt  Chassis-Massepunkt
+MultiPlus-Gehäuse                        Chassis-Massepunkt
+PV-Rahmen / Modulrahmen, falls geerdet   Chassis-Massepunkt
+Metallgehäuse DC-Verteilung              Chassis-Massepunkt
+OBO 1809 PE-/PA-Schiene                  Chassis-Massepunkt
+Bewertung mit Multimeter im Ohm-Bereich
+
+Für den zentralen DC-Massepunkt gilt als Praxisziel:
+
+Hauptmassepunkt / kurze massive Verbindung:
+so niedrig wie mit dem Multimeter sinnvoll messbar
+
+Ziel:
+nach Abzug der Messleitungswiderstände möglichst nahe 0,00 Ω
+
+Auffällig:
+schwankende Werte
+Werte > 0,05–0,10 Ω an kurzen Hauptverbindungen
+Wackelkontakt bei Bewegung des Kabels
+
+Ein normales Multimeter kann Milliohmwerte nicht zuverlässig auflösen. Deshalb ist diese Messung nur eine Vorprüfung.
+
+3.2 Besser: Milliohmmeter / Kelvinmessung
+
+Besser:
+
+4-Leiter-Milliohmmeter / Kelvinmessung
+Prüfstrom ideal 1–10 A
+
+Praxisziel für den zentralen DC-Massepunkt:
+
+Hauptmassepunkt / kurze massive Verbindung:
+im Milliohm-Bereich
+
+Ziel:
+< 5 mΩ
+
+Sehr gut:
+< 1–2 mΩ
+
+Bei dünneren Schutz-/Potentialausgleichsleitungen können höhere Werte normal sein. Bei deinem 48-V-Hauptsystem sollte am zentralen Massepunkt aber keine „irgendwie piept“-Verbindung entstehen, sondern eine belastbare, niederohmige Verbindung.
+
+4. Spannungsfallprüfung unter Last mit Multimeter
+
+Das ist die wichtigste Messung, die du mit deinem Multimeter selbst sinnvoll durchführen kannst.
+
+Dabei misst du nicht nur Widerstand, sondern ob der Massepunkt unter realer Last auffällig abfällt.
+
+Vorgehen DC
+1. Batterie aktivieren.
+2. Einen definierten Verbraucher einschalten, z. B. 20–50 A DC-Last oder MultiPlus mit AC-Last.
+3. Multimeter auf DC-mV stellen.
+4. Messpunkt A: Systemminus / Lynx Minus nach Shunt.
+5. Messpunkt B: Chassis-Massepunkt.
+6. Spannung in mV ablesen.
+7. Strom parallel über Shunt / Cerbo / Zangenamperemeter erfassen.
+8. Widerstand berechnen.
+Bewertung
+bei 20 A:
+ideal < 10–20 mV
+
+bei 50 A:
+ideal < 25–50 mV
+
+bei 100 A:
+ideal < 50–100 mV
+Rechnung
+R = U / I
+
+Beispiel:
+
+50 mV bei 50 A
+
+0,050 V / 50 A = 0,001 Ω = 1 mΩ
+
+Wenn du bei 50 A schon 300 mV oder mehr zwischen Minusbus und Chassis siehst, ist der Massepfad zu schlecht oder falsch geführt.
+
+Wichtig
+
+Diese Messung ist sehr hilfreich, ersetzt aber nicht:
+
+- Schutzleiterprüfung 230 V
+- Isolationsmessung
+- RCD/FI-Prüfung
+- finale VDE-Abnahme
+5. Isolationsprüfung 230 V
+
+Nach DIN VDE 0100-600 gehört zur Erstprüfung auch die Isolationsmessung. Fachquellen nennen als Mindestwert bei Stromkreisen bis 500 V üblicherweise 1,0 MΩ; gemessen wird zwischen aktiven Leitern und dem mit Erde verbundenen Schutzleiter.
+
+Mit Multimeter?
+
+Ein normales Multimeter ist dafür nicht geeignet.
+
+Grund:
+
+Ein Multimeter misst Widerstand mit sehr niedriger Prüfspannung.
+Eine Isolationsmessung benötigt typischerweise eine deutlich höhere Prüfspannung, z. B. 500 V DC.
+
+Mit dem Multimeter kannst du höchstens grob prüfen:
+
+L gegen PE: kein niederohmiger Kurzschluss
+N gegen PE: kein niederohmiger Kurzschluss
+L gegen N: kein niederohmiger Kurzschluss
+
+Das ist aber nur eine grobe Kurzschlussprüfung und keine Isolationsprüfung.
+
+Wichtig
+
+Vor der Isolationsmessung müssen empfindliche Geräte berücksichtigt werden:
+
+MultiPlus
+Cerbo GX
+Netzteile
+Überspannungsschutz
+Elektronikgeräte
+MPPT
+Router
+Starlink-Netzteil
+
+Eine 500-V-Isolationsmessung falsch angesetzt kann Elektronik beschädigen. Das muss eine Elektrofachkraft passend vorbereiten.
+
+6. RCD/FI-Prüfung
+
+Für Landstrom/230 V brauchst du in der Caravan-/Wohnmobilanlage einen Schutz durch RCD/FI. DIN VDE 0100-721 ist die einschlägige Norm für elektrische Anlagen in Caravans und Motorcaravans.
+
+Mit Multimeter?
+
+Mit einem normalen Multimeter kannst du keine vollständige RCD-Prüfung durchführen.
+
+Nicht messbar mit normalem Multimeter:
+
+RCD-Auslösezeit bei IΔn
+RCD-Auslösestrom / Rampentest
+Berührungsspannung unter Prüfbedingungen
+Schleifenimpedanz / Netzinnenwiderstand
+Was du mit Multimeter vorprüfen kannst
+
+Du kannst nur die Spannungen prüfen:
+
+L ↔ N: ca. 230 V
+L ↔ PE: ca. 230 V
+N ↔ PE: ideal nahe 0 V, abhängig vom Netz und Lastzustand
+
+Außerdem kannst du die Testtaste am FI betätigen. Das zeigt aber nur, dass der FI mechanisch/elektrisch grundsätzlich auslöst. Es ersetzt nicht die Messung von Auslösezeit und Auslösestrom.
+
+Finale Prüfung
+
+Geprüft wird mit Installationstester:
+
+RCD-Auslösezeit bei IΔn
+RCD-Auslösestrom / Rampentest
+Berührungsspannung
+korrekte Polung L/N/PE
+Schleifenimpedanz / Netzinnenwiderstand, soweit sinnvoll
+
+Das ist wichtig, weil der Massepunkt allein keine Sicherheit garantiert. Der FI muss im Fehlerfall zuverlässig auslösen.
+
+7. Prüfung „Karosserie unter Spannung“
+
+Gerade im Camper relevant: Bei Landstrom kann durch schlechte PE-Verbindung oder kapazitive Ableitströme eine Spannung gegen Erde messbar sein.
+
+Mit Multimeter
+
+Mit dem Multimeter kannst du orientierend messen:
+
+Karosserie ↔ PE Campingplatz
+Karosserie ↔ Schutzleiter CEE
+Karosserie ↔ N
+L ↔ PE
+L ↔ N
+N ↔ PE
+
+Aber Vorsicht: Ein hochohmiges Multimeter kann Phantomspannungen anzeigen. Deshalb ist diese Messung nur eine Vorprüfung.
+
+Besser
+
+Nicht nur mit hochohmigem Multimeter messen, weil das oft Phantomspannungen zeigt. In solchen Fällen ist ein zweipoliger Spannungsprüfer mit Lastzuschaltung sinnvoller.
+
+Praktisch prüfen mit zweipoligem Spannungsprüfer/Duspol:
+
+Karosserie ↔ PE Campingplatz
+Karosserie ↔ Erdspieß / echte Erde, nur als Diagnose
+L ↔ PE
+L ↔ N
+N ↔ PE
+
+Wenn zwischen Karosserie und Erde unter Last relevante Spannung bleibt:
+
+Landstrom trennen
+Ursache suchen
+PE-Verbindung prüfen
+RCD/FI prüfen lassen
+keine weitere Nutzung bis zur Klärung
+8. Dokumentation für TÜV / eigene Sicherheit
+
+TÜV NORD nennt bei Wohnmobil-Zulassung elektrische Installationen nach VDE-Normen, z. B. DIN VDE 0100-721, als Vorgabe. Das heißt nicht automatisch, dass jeder Prüfer ein vollständiges VDE-Protokoll verlangt, aber für deine Sicherheit solltest du eins haben.
+
+Prüfprotokoll sollte enthalten
+Fahrzeug / Datum / Prüfer
+Netzform / Einspeisung / RCD-Typ
+Massepunkt Lage + Foto
+Schraubengröße / Kabelquerschnitt / Leitungslänge
+Multimeter-Vorprüfung PE-/PA-Durchgang
+RPE / Rlow Messwerte mit VDE-Tester
+Isolationswiderstand
+RCD-Auslösezeit und Auslösestrom
+Schleifenimpedanz / Netzprüfung
+DC-Massepunkt Milliohmwert
+Spannungsfall unter Last
+Funktionsprüfung MultiPlus Erdungsrelais / RCD im Inselbetrieb
+Mängel / Nacharbeit / Freigabe
+
+Die Multimeterwerte kannst du als Vorprüfwerte dokumentieren, aber sie ersetzen nicht die VDE-Messwerte.
+
+9. Konkreter Prüfablauf für deinen Massepunkt
+Schritt 1: Anlage spannungsfrei
+Landstrom abziehen
+MultiPlus aus
+Batterie-Hauptschütz aus
+PV trennen
+Orion/Ladebooster aus
+Generator aus
+Spannungsfreiheit prüfen
+Schritt 2: Sichtprüfung
+blankes Metall
+saubere Crimpung
+richtiger Kabelquerschnitt
+feste Schraubverbindung
+keine Korrosion
+keine Lackschicht
+Zugentlastung
+keine losen Kabelstapel
+Kabel nicht auf Zug
+Kabel mechanisch geschützt
+keine Scheuerstellen
+Beschriftung vorhanden
+Schritt 3: PE-/PA-Vorprüfung mit Multimeter
+
+Multimeter auf Ohm stellen. Messleitungen vorher kurzschließen und Eigenwiderstand notieren.
+
+Messen:
+
+CEE-PE → Chassis-Massepunkt
+PE-Schiene → Chassis-Massepunkt
+jede Steckdose PE → Chassis-Massepunkt
+MultiPlus-Gehäuse → Chassis-Massepunkt
+PV-Unterkonstruktion → Chassis-Massepunkt
+MPPT-Gehäuse → Chassis-Massepunkt
+Metallgehäuse DC-Verteilung → Chassis-Massepunkt
+
+Bewertung:
+
+Werte müssen niedrig, stabil und reproduzierbar sein.
+Schwankende Werte bedeuten Kontaktproblem.
+Hohe Werte an kurzen Hauptverbindungen bedeuten Verbindung öffnen und nacharbeiten.
+Schritt 4: PE-Niederohmigkeit final messen
+
+Mit VDE-Tester ≥ 200 mA:
+
+CEE-PE → Chassis-Massepunkt
+PE-Schiene → Chassis-Massepunkt
+jede Steckdose PE → Chassis-Massepunkt
+MultiPlus-Gehäuse → Chassis-Massepunkt
+
+Diese Messung ist die relevante Messung für die Schutzleiterdurchgängigkeit.
+
+Schritt 5: DC-Massepunkt mit Multimeter prüfen
+
+Mit Multimeter im Ohm-Bereich als Vorprüfung:
+
+Lynx/Systemminus nach REC-Shunt → Chassis-Massepunkt
+MultiPlus-Gehäuse → Chassis-Massepunkt
+PV-Rahmen, falls geerdet → Chassis-Massepunkt
+
+Danach besser mit Milliohmmeter/Kelvinmessung:
+
+Lynx/Systemminus nach REC-Shunt → Chassis-Massepunkt
+MultiPlus-Gehäuse → Chassis-Massepunkt
+PV-Rahmen, falls geerdet → Chassis-Massepunkt
+Schritt 6: Lasttest DC mit Multimeter
+20–50 A Last einschalten
+Multimeter auf DC-mV stellen
+Spannung zwischen Systemminus und Chassis-Massepunkt messen
+Wert in mV dokumentieren
+Strom dokumentieren
+R = U / I berechnen
+
+Beispiel:
+
+25 mV bei 50 A = 0,0005 Ω = 0,5 mΩ
+
+Das ist ein sehr guter Wert.
+
+Schritt 7: 230-V-Spannungsvorprüfung mit Multimeter
+
+Nur wenn die Anlage korrekt aufgebaut und sicher ist:
+
+L ↔ N: ca. 230 V
+L ↔ PE: ca. 230 V
+N ↔ PE: nahe 0 V, abhängig vom Netz
+Karosserie ↔ PE: nahe 0 V
+
+Diese Messung zeigt nur grobe Fehler. Sie ersetzt keine RCD-/Schleifenimpedanz-/Isolationsprüfung.
+
+Schritt 8: 230-V-Prüfung durch Elektrofachkraft
+
+Durch Elektrofachkraft:
+
+Isolationsmessung
+RCD-Test
+Polprüfung
+Schleifenimpedanz / Netzprüfung
+Funktionsprüfung MultiPlus / Erdungsrelais / Inselbetrieb
+Prüfung der Abschaltbedingungen
+Dokumentation der Messwerte
+Freigabe",,,,0,,,,,,,,,,,
+1.1.17,,Polschutzfett Liqui Moly Batterie-Pol-Fett 3140,1,"4,45","5,95","10,4",,,,,,Planung erl.,https://oeldepot24.de/Liqui-Moly-3140-Batterie-Pol-Fett-50-g,,,,75,"0,075",,,,,,,,,,,
+1.1.18,,Schraubenlack,1,"4,4",,"4,4",,,,,,Planung erl.,https://www.reichelt.de/de/de/shop/produkt/sicherungslack_jamara_hochfest_10g_gruen-327913?utm_source=chatgpt.com,,,,10,"0,01",,,,,,,,,,,
+,,"154,53",,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.2,,"Batterie 16S3P, 48 Zellen, 51,2 V, ca. 48,2 kWh 942Ah",,,,,,,,,,,,"Rechnung:
+48 × 3,2 V × 314 Ah = 48.230 Wh = 48,23 kWh.
+16S3P = 16 × 3,2 V = 51,2 V nominal.
+3P × 314 Ah = 942 Ah.
+
+Konsequenz: Angabe ist richtig, wenn es tatsächlich EVE MB31 / 314 Ah oder gleichwertige 314-Ah-Zellen sind. In der Liste fehlt aber noch: Zellmodell, Datenblattversion, QR-/Batch-Dokumentation, UN38.3-Testsummary/Sicherheitsdatenblatt und Kapazitäts-/IR-Prüfprotokoll. UN38.3 ist für den Transport von Lithiumzellen/-batterien relevant; ohne bestandene UN38.3-Prüfung dürfen Lithiumbatterien regulär nicht als Gefahrgut transportiert werden.
+
+Status: elektrisch plausibel, mechanisch offen.
+
+4 Module à 4S3P ergeben zusammen 16S3P. Das passt.
+
+Offen / nicht freigegeben:
+
+Modulgewicht: 12 Zellen pro Modul × ca. 5,6 kg = ca. 67 kg nur Zellen je Modul.
+Gesamtzellgewicht: 48 × ca. 5,6 kg = ca. 269 kg nur Zellen.
+Es fehlt die Fahrzeugbefestigung gegen Bremsen, Ausweichen, Schlagloch, Crashlasten und Vibration.
+„Wohnraum“ als Einbauort reicht nicht als Sicherheitsnachweis.
+
+Das EVE-MB31-Datenblatt nennt 5.600 g ±300 g je Zelle sowie die Zellmaße und Betriebsgrenzen.
+
+Konsequenz: CAD allein reicht nicht. Es braucht eine mechanische Befestigungsberechnung und reale Haltepunkte am Fahrzeug",,,,0,,,,,,,,,,,
+1.2.1,,LiFePO4 Batterie,48,"62,9",,"3019,2",,,,,,,,"Händler fragen
+
+Mit Barcode?
+Wiedersandsmessung vorhanden? z.B. ,25 Ohm sollte nicht darüber sein unterschied von 0,2
+Initiale Spannung bei Anlieferung 3,29V
+Wurde Kapäzitätstest durchgeführt?
+
+
+
+
+",,,"5,6","268,8",,,,,,,,,,,
+1.2.2,642×500×290,"LiFePO4 Batteriepack 4 x 
+Batteriemodul 1: 4S3P, Gruppen 1–4 
+Batteriemodul 2: 4S3P, Gruppen 5–8
+Batteriemodul 3: 4S3P, Gruppen 9–12
+Batteriemodul 4: 4S3P, Gruppen 13–16",,,,0,,,,,,CAD erstellt,,"Die Zellpole der EVE-Zellen müssen vor der Montage gründlich mit Ethanol gereinigt werden                             Werkzeug isolieren
+Keine Graphitpaste verwenden",,Wohnraum,0,0,,,,,,,,,,,
+1.2.3,300×10×10,Gewindestangen M10 (30 cm),16,"11,25",,180,,,,,0,CAD erstellt,,"Status: Anzahl plausibel, Länge und Kraft nicht freigegeben.
+
+16 Stück passt, wenn jedes der 4 Module mit 4 Stangen komprimiert wird.
+
+Problem: Deine Angabe „2,5–3,0 Nm gleichmäßig auf alle 4 Stangen“ ist kein belastbarer Kompressionsnachweis. Drehmoment ist bei Gewindestangen wegen Reibung stark ungenau. EVE nennt für MB31 eine empfohlene Kompressionskraft von 3.000–7.000 N, maximal 10.000 N; zu hohe Kompression kann die Zellen beschädigen.
+
+Konsequenz:
+Nicht nur Drehmoment vorgeben. Ergänzen:
+
+Tellerfedern oder definierte Druckfedern
+große Unterlegscheiben / Lastverteilung
+Mess-/Prüfmethode für Kompressionskraft
+Nachweis, dass 300 mm Länge mit Platten, Isolierung, Scheiben und Muttern reicht",,Wohnraum,1800,"28,8",,,,,,,,,,,
+1.2.4,,Einschlagmuttern M10 verzinkt,16,"2,9",,"46,4",,,,,0,CAD erstellt,,"Status: nicht freigegeben.
+
+Einschlagmuttern sind für eine dauerhafte, vibrationsbelastete Batteriekompression im Fahrzeug kritisch. Sie können sich lösen oder aus der Platte ziehen.
+
+Konsequenz: Besser: durchgehende M10-Stangen mit Scheiben, selbstsichernden Muttern / Kontermuttern / Sicherungssystem, dokumentierter Vorspannung und Sichtmarkierung.",,Wohnraum,40,"0,64",,,,,,,,,,,
+1.2.5,500×250×21,Siebdruckplatte 21 mm (Zellauflage),12,"1,85",,"22,2",,,,,0,CAD erstellt,,"Status: offen / wahrscheinlich unvollständig.
+
+3 Platten pro Modul sind nur dann ausreichend, wenn CAD eindeutig zeigt, dass sie als End-/Zwischenplatten funktionieren und die Zellflächen gleichmäßig drücken. Als alleinige Kompressionsstruktur ist Siebdruck kritisch wegen Biegung, Kriechen, Feuchte und Brandverhalten.
+
+Konsequenz: Nicht freigeben, bis geklärt ist:
+
+Plattenposition je Modul
+Durchbiegung unter Kompressionskraft
+Druckverteilung über Zellfläche
+Brand-/Isolationskonzept
+ob Metallendplatten + Isolationslagen sinnvoller sind",,Wohnraum,1850,"22,2",,,,,,,,,,,
+1.2.6,,Epoxy-Isolationsplatte für LiFePO₄ 8 2 Aussen + 7 dazwische= 9 * 6 Blöcke=54,54,"5,7",5,"312,8",,,,,0,CAD erstellt,,"Danach Polfett Auftragen
+Status: Menge/Logik widersprüchlich.
+
+Der Text „8 2 Außen + 7 dazwischen = 9 × 6 Blöcke = 54“ passt nicht sauber zu 4 Modulen à 12 Zellen.
+
+Bei 4 Modulen mit je 12 Zellen wären je nach Zelllayout andere Mengen möglich, z. B.:
+
+pro Modul 11 Zwischenlagen + 2 Außenlagen = 13
+4 Module × 13 = 52
+
+54 kann richtig sein, aber die Herleitung passt nicht zur aktuellen Modulstruktur.
+
+Konsequenz: Menge erst nach Zelllayout freigeben. Es fehlen außerdem Maße, Material, Spannungsfestigkeit, Temperaturbereich, Kanten-/Scheuerschutz und Brandklasse.",,Wohnraum,0,0,,,,,,,,,,,
+1.2.7,,Ethanol Würth IPA-Reiniger Allzweck-Reiniger 500 ml ,2,"9,99","5,9","25,88",,,,,,,https://www.loecken24.de/Wuerth-IPA-Reiniger-Allzweck-Reiniger-500-ml/0893223500?utm_source=chatgpt.com,"Fehlt noch:
+
+fusselfreie Tücher
+Nitrilhandschuhe
+Drehmomentmarkierung / Lackstift
+keine Reinigung unter Spannung
+vollständige Trocknung vor Montage",,,,,,,,,,,,,,,
+1.2.8,,Zellverbinder Set (Kupfer),48,"4,60333",,"  220,96 € ",,,,,0,CAD erstellt,https://www.lifepo4-verbinder.de/produkt/flexible-isolierte-lifepo4-verbinder-busbars-zellenverbinder-bis-300a-6mm-staerke-diy-stromspeicher-mit-zellen-von-280ah-bis-314ah/,"Produktstrom grundsätzlich passend, Anzahl/Layout nicht freigegeben.
+
+Der verlinkte Verbinder wird als flexibler, isolierter Kupferverbinder für 280–314-Ah-Zellen, M6, 6 mm, bis 300 A beschrieben. Das passt vom Strom her zu deinem geplanten 140-A-System, aber das ist noch keine Freigabe für dein konkretes 16S3P-Layout.
+
+Großes Problem: 48 Verbinder sind ohne Schalt-/Busbar-Plan nicht belegbar. Bei 16S3P brauchst du:
+
+parallele Verbindung der 3 Zellen je Zellgruppe
+Reihenschaltung der 16 Gruppen
+saubere Stromverteilung in jeder 3P-Gruppe
+Pack+ / Pack− Abgänge
+Messleitungsanschlüsse
+Terminalabdeckungen
+
+Konsequenz: Nicht kaufen/freigeben, bis ein Busbar-Plan vorliegt. 48 Stück können zu wenig sein oder geometrisch falsch liegen.",,Wohnraum,0,0,,,,,,,,,,,
+1.2.9,,BMS-Messkabel Kabelbaum mit Stecker für 2Q BMS Universal BMS vorkonfektionierter Kabelstrang,1,59,"4,9","  63,90 € ",,,,,,,https://solardirekt24.de/Informationen/Versandkosten/,"Status: grundsätzlich OK, aber nur bei passender REC-2Q-Ausführung.
+
+Das REC-2Q-Manual zeigt den 20-poligen Anschluss für Zellmessung, PACK+, PACK− und Precharge.
+
+Konsequenz: Ergänzen:
+
+Pinout-Prüfprotokoll B0–B16
+jede Leitung vor Einstecken gegen B0 messen
+Leitungsschutz / Scheuerschutz
+Zugentlastung
+Beschriftung beidseitig
+keine Führung parallel zu Hauptstromkabeln",,,,,,,,,,,,,,,
+1.2.10,,"Silikonlitze 0,5–1,0 mm², mehrfarbig Xenterio SiF Silikon-Schaltlitzen-Sortiment nach bedarf zu noch Aderendhülsen 0,75 mm² 100 Stück",1,"59,95",0,"  59,95 € ",,,,,,,,,,,,,,,,,,,,,,,
+1.2.11,180×120×40,"REC 2Q BMS Universal 4–16S, CAN, mit externem 300 A / 25 mV Shunt",1,389,,389,24,2,"52,8","52,8","52,8",CAD,https://www.solardirekt24.de/rec-batterie-management-system-2q-bms-16s-inkl.-1x-temperaturfuehler-und-kabel-0-mwst-2qbms16s,Wichtige Korrektur: Das REC-BMS schaltet nicht den Hauptstrom selbst. Der interne Opto-Relay-Ausgang ist laut Manual nur bis 3 A bei 100 V DC spezifiziert; der Hauptstrom muss über ein externes DC-Schütz / Relais laufen.,,Wohnraum,500,"0,5",,,,,,,,,,,
+1.2.12,,DS18B20-Temperatursensoren 1 Meter,2,"2,99","3,19","9,17",,,,,,,https://arduino-projekte.info/products/ds18b20-temperatur-sensor-kabel-wasserdicht?variant=50468802298120,"1 Sensor pro 4S3P-Modul
+→ mittig im Zellblock
+→ auf der Zellseite, nicht oben auf dem Zellpol
+→ möglichst zwischen zwei innenliegenden Zellen
+→ thermisch gut angekoppelt
+→ elektrisch isoliertAber: 
+
+Die Sensoren aus dem Arduino-/Hobbybereich müssen in der Praxis geprüft werden:
+
+alle 4 werden im REC erkannt
+Fehler bei abgezogenem Sensor wird erkannt
+Kabel nicht parallel zu Hauptstromleitungen
+Sensor thermisch an Zellseitenfläche, elektrisch isoliert
+Zugentlastung vorhanden
+
+REC beschreibt, dass ein defekter/abgezogener Temperatursensor Fehler 8 auslöst und Laden/Entladen deaktiviert.",,,,,,,,,,,,,,,
+1.2.13,,DS18B20-Temperatursensoren 2 meter,2,"3,99",,"7,98",,,,,,,https://arduino-projekte.info/products/ds18b20-temperatur-sensor-kabel-wasserdicht?variant=50468802298120,"zwischen Zellgruppe 2 und Zellgruppe 3
+mittig in der 4S-Reihe
+auf halber Zellhöhe
+zwischen den mittleren Zellen des 3P-Blocks                
+Sensorhülse flach an Zellseitenfläche
+dünnes Wärmeleitpad oder Wärmeleitkleber
+darüber Kaptonband / Glasfaserband zur Fixierung
+Kabel mit Zugentlastung
+Sensor elektrisch isoliert halten                                                                                                ",,,,,,,,,,,,,,,
+1.2.14,,Beschriftung,,,,,,,,,0,,,"Beschriftung 
+140 A max Ladung. 2,5 – 3,0 Nm gleichmäßig auf alle 4 Stangen Batteriemodul 1: 4S3P, Gruppen 1–4 
+140 A max Ladung. 2,5 – 3,0 Nm gleichmäßig auf alle 4 Stangen Batteriemodul 2: 4S3P, Gruppen 5–8 
+140 A max Ladung. 2,5 – 3,0 Nm gleichmäßig auf alle 4 Stangen Batteriemodul 3: 4S3P, Gruppen 9–12 
+140 A max Ladung. 2,5 – 3,0 Nm gleichmäßig auf alle 4 Stangen Batteriemodul 4: 4S3P, Gruppen 13–16
+
+Die exakte Stufentabelle 1–4 °C = 15 A, 5–9 °C = 37 A, 10–14 °C = 94 A, ab 15 °C = 140 A bekommst du im REC selbst nicht als frei programmierbare Temperatur-/Stromkennlinie hinterlegt. Abschaltung  55°. REC BMS:
+
+- TMIN als harte Untertemperatur-Abschaltung setzen
+- TMAX passend nach Zell-/Systemgrenze setzenEntladestrom/Ladestrom mit BMS abgleichen. 
+
+1. Grundparameter
+
+REC-Parameter        Wert
+DIP        16S Zellanzahl 
+BMS-Adresse        1
+CHEM        3            = LiFePO₄
+CAPA        942.000   942 Ah
+SISN            1         Anzahl Inverter/Charger (MultiPlus-II)
+CHRG          1         Victron CAN-Protokoll
+CANS           ?         auf 500 kbit/s, passend zu Cerbo BMS-Can
+OPTO1 = Charge Enable für Fremdlader
+
+Optional falls Batterieheizung gekauft wird:
+OPTO2 = Heater Enable / Batterieheizung Freigabe
+OPTO2: Heater Enable
+EIN < ca. 16 °C
+AUS > ca. 18 °C
+mit separater Sicherung und Thermoschutz
+
+2. Ladestrom / Entladestrom
+
+CHAC        0,149         0,149 × 942 = 140 A
+MAXC        140.000     140 A Ladeobergrenze pro Gerät
+DCHC        0,149          0,149 × 942 = 140 A
+MAXD        140.000      140A Entladeobergrenze pro Gerät
+SISN          1                  ein MultiPlus/Inverter-Charge
+CANF         2                 = 500 kbit/s
+CCMX        160.000        obere Sicherheits-/Systemgrenze
+DCMX        220.000       Batterie-Entlade-Hardlimit obere Sicherheits-/Systemgrenze
+
+3. Zellspannungen
+CHAR        3.500            3,500 V Lade-Endspannung pro Zelle ergibt 56,0 V konservativ: 3,5V statt 3,65V → Lebensdauer ca. 2× länger gegenüber Vollladen.
+CMAX        3,600            Zell-Überspannungs-Abschaltung
+MAXH        0,100            Wiedereinschalt-Abstand (Hysterese Überspannung)
+BMIN        3.450          ,   Balancing beginnt ab 3,45 V/Zelle
+BVOL oder BALV        3,500         Balancing End / obere Balancezone
+CHIS        0,200             End-of-charge Hysterese
+CFVC        0,500            Float-Absenkung nach Vollladung
+CLOW        2,900           ab hier Entladestrom reduzieren
+CMIN        2,800             Zell-Unterspannungs-Abschaltung
+MINH        0,100             Wiedereinschalt-Abstand (Hysterese Unterspannung)
+RAZL        0,100             Alarm bei 100 mV Zellabweichung
+SOCH       0.050              5 % SOC-Wiedereinschalt (Hysterese)
+UBDI        0.008               8 mV Differenz für Ladeende/Balancebewertung
+
+
+4. Temperaturparameter
+TMIN        15.000            15 °C
+TMAX       55.000            55 °C 
+TBAL        55.000            55 °C 
+BMTH       5.000               5 °C
+
+5. Shunt / Strommessung
+Shunt oder Hardware        300 A / 25 mV          Shunt-Typ
+IOJA        0.02343750
+IOFF        Danach IOFF bei echtem 0A Einstellung kalibrieren.
+
+6. Precharge / Schützsteuerung
+PRCT      5                     Startwert für Vorladung 4 Sec
+1 s        PRCT 2
+2 s        PRCT 3
+3 s        PRCT 4
+4 s        PRCT 5
+5 s        PRCT 6
+Beim REC 2Q ist dafür intern ein 25-Ω-Precharge-Widerstand vorhanden. Das REC lädt damit zuerst die Systemseite vor und schaltet danach den Hauptschütz frei. REC beschreibt genau diesen Ablauf: erst Precharge über den 25-Ω-Widerstand, dann nach dem Timer PRCT Hauptschütz ein.
+
+PRCT 5 = ca. 4 s ist korrekt, wenn die Software „Sekunden + 1“ nutzt. REC beschreibt PRCT als Wert 2–31, entsprechend 1–30 s Verzögerung, also eingestellte Verzögerung in Sekunden + 1. Danach muss zwingend gemessen werden, ob die Systemseite mindestens die Inverter-Mindestspannung oder 85 % der Batteriespannung erreicht
+Inbetriebnahme-Pflichttest
+
+Das ist kein optionaler Luxus, sondern Sicherheitsprüfung:
+
+REC zeigt 16 Zellspannungen plausibel.
+Alle Temperatursensoren werden erkannt.
+Bei abgezogenem Temperatursensor muss Fehler kommen; REC-Fehler 8 deaktiviert Laden und Entladen.
+Bei Zelltemperatur unter 15 °C darf Victron nicht laden.
+Cerbo zeigt REC als BMS / Battery Monitor.
+DVCC ist aktiv.
+Max. Ladestrom am Cerbo bleibt bei 145 A.
+MultiPlus-Ladestrom bleibt separat auf max. 70 A bzw. Gerätegrenze.
+MPPTs + MultiPlus zusammen überschreiten nicht 145 A Batterie-Ladestrom.
+Nicht-Victron-Ladequellen müssen bei BMS-Ladesperre wirklich aus sein.
+
+REC 2Q BMS Fehlercodes:
+1 Zellüberspannung
+2 Zellunterspannung
+3 Zellspannungsdifferenz zu hoch
+4 Zelltemperatur zu hoch
+5 BMS-Übertemperatur / Balancing-Übertemperatur
+6 Zellzahl / Adresse falsch
+7 Untertemperatur Laden
+8 Temperatursensor fehlt/defekt
+9 RS-485 Master-Slave Kommunikationsfehler
+10 Zellkurzschluss / Messfehler / Zellmessleitung / Fuse
+11 Hauptschütz / Relais Kurzschluss
+12 Strommessfehler / Überstrom / CCMX/DCMX überschritten
+13 falsche Zellchemie
+14 EEPROM-Datenfehler
+15 Balancing-/Messfehler
+16 interner I2C/SPI-Kommunikationsfehler
+17 Strom > 1,2 × MAXC/MAXD",,,,,,,,,,,,,,,
+1.2.15,,CAN-Kabel zur Verbindung REC-BMS / VICTRON GX-Device,1,"21,42",1,"22,42",,,,,,,https://www.power-and-storage.de/shop/CAN-Kabel-zur-Verbindung-REC-BMS-VICTRON-p191206565?utm_source=chatgpt.com,"Status: nur mit Pinout/Terminierung freigegeben.
+
+Victron trennt VE.Can und BMS-Can. BMS-Can läuft für Managed Batteries typischerweise mit 500 kbit/s; VE.Can und BMS-Can dürfen nicht auf demselben Bus liegen.
+
+Konsequenz: Prüfen:
+
+korrektes REC↔Victron-Kabel, nicht irgendein RJ45
+richtige CAN-Terminierung
+REC im Cerbo als BMS sichtbar
+kein Mischen mit Lynx Shunt VE.Can auf demselben Bus, falls der Bus nicht dafür vorgesehen ist",,,,,,,,,,,,,,,
+1.2.16,,"Blue Sea Class T Sicherungshalter 225–400A, Art. BS5502100 / 5502100",1,"80,67","6,9","87,57",,,,,,,https://frenchman-energy.eu/Blue-Sea-Sicherungshalter-fuer-Class-T-Sicherung-225-400A?utm_source=chatgpt.com,"Status: Bauteil grundsätzlich OK, Auslegung offen.
+
+Die Blue-Sea-5118-Class-T-Sicherung ist mit 250 A, 125 V DC und 20.000 A Interrupt Capacity bei 125 V DC angegeben. Der Halter 5502100 ist für Class-T-Sicherungen 225–400 A vorgesehen.
+
+Aber: Die Sicherung ist noch nicht normgerecht freigegeben, weil Kabelquerschnitt, Kabellänge, Verlegeart, Kurzschlussstrom, Schütz, Inverter-Einschaltstrom und Abschaltkennlinie fehlen.
+
+Konsequenz: 250 A ist plausibel, aber erst freigeben, wenn Hauptleitung und Schaltgeräte dazu passen.",,,,,,,,,,,,,,,
+1.2.17,,"Hauptsicherung Blue Sea Class T Sicherung 250A, Art. 5118  250 A, ≥80/125 V DC, ≥20 kA AIC",1,"36,72","6,9","43,62",,,,,,,https://frenchman-marine.eu/Blue-Sea-Class-T-Sicherung-250A,,,,,,,,,,,,,,,,
+1.2.18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.2.19,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+1.2.20,,"  4.511,05 € ",,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+1.2.21,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,0,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,#REF!,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.3,,Solar Installation,,,,,,Dez (spalte U),,,,,,"Fehler 4 · String 2 Spannungsproblem (2 Module, 48V-System) – noch offen Sommer-Ausfall möglich
+
+Dieser kritische Punkt aus der Erstanalyse wurde noch nicht korrigiert:
+Zustand	Vmp String 2	Vergleich	Ergebnis
+25°C (Normal)	62,2V	> 53V MPPT-Start	✓ lädt
+75°C Zelltmp. (Sommer, schwarzes Dach)	~53,5V	Float 54,4V	✗ lädt nicht!
+80°C Zelltmp. (worst case)	~51,8V	Start ~53V	✗ MPPT deaktiviert
+
+Empfehlung (Auswahl):
+
+Option A (beste): Alle 5 Module in Serie → 1× MPPT 250/60 → spart €330 MPPT-Kosten. Voc bei -20°C = 208V < 250V ✓.
+
+Option B: 6. Modul kaufen, String 2 auf 3 Module erhöhen → sicherer Vmp bei Hitze = 93V ✓. Kosten: ca. €80.",,,,0,,,Ertrag pro modul,,,,,,,,
+1.3.1,,"Sikaflex 554, schwarz, 300 ml",6,18,3,111,,,,,,,https://www.fritz-berger.de/artikel/sika-sikaflex-554-montageklebstoff-217196?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.3.2,,"Sika Aktivator-205, 250 ml",1,18,,18,,,,,,,https://www.fritz-berger.de/artikel/sika-aktivator-205-6559?varid=10584,,,,,,,,,,,,,,,,
+1.3.3,,"Schleifvlies 3M Scotch-Brite 7447 PRO Handpad rot, Very Fine, 224 × 158 mm",20,"1,5",0,30,,,,,,,https://www.shop-sks.com/3M-Scotch-Brite-Handpad-7447-PRO-rot-152-mm-x-228-mm-A-very-fine-Karton-20Stueck?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.3.4,,"Kimtech Science 7552, 1 Box à 286 Tücher",3,"5,9",5,"22,7",,,,,,,https://schutzmasken-hannover.de/?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.3.5,,"Wellrohr Auprotec PP, UV- und hitzebeständig, M20 innen Ø 17 mm, 20 m",1,"42,5",5,"42,5",,,,,,,https://auprotec.de/de/elektrik/isolation/wellrohr-ungeschlitzt/20m-pp-wellrohr-ungeschlitzt-nw-17-schwarz-innen-oe-16-8-mm-uv-hitzebestaendig/p/044725?utm_source=chatgpt.com&_fc_state=0,Für PV-Leitungen auf dem Dach,,,,,,,,,,,,,,,
+1.3.6,,"Weidmüller CB-UVR 200/4.8 BK Kabelbinder, UV-beständig, 100 St.",1,"6,83","5,9","6,83",,,,,,,https://www.elektromax24.de/100-st.-weidmueller-kabelbinder-cb-uvr-200-4.8-bk-uv-bestaendig-200mm?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.3.7,,"OBO Bettermann Quickschellen / Rohrschellen schwarz M20, 30 Stück",2,"7,29",0,"14,58",,,,,,,https://www.kaufland.de/product/458758300/?utm_source=chatgpt.com,Befestigung unter Modulen / an Montageschienen,,,,,,,,,,,,,,,
+1.3.8,,Gummitüllen / Durchführungstüllen Sortiment,1,"12,96",0,"12,96",,,,,,,https://www.tuning-parts24.de/p/gummi-durchgangstuellen-sortiment-metrisch-180-tlg..html,falls Kabel durch Blech/Profil geführt werden,,,,,,,,,,,,,,,
+1.3.9,,MC4 Steckverbinder Original Stäubli (Paare),6,6,,36,,,,,0,Prüfen,,4 Module + Reserve,,Dach,20,"0,12",,,-1905,Apr,,,,,,,
+1.3.10,115×98×36 mm,PV-Dachdurchführung Scanstrut DS-H-MULTI-BLK horizontale Multi-Kabeldurchführung 4-fach IP68,1,62,,62,,,,,0,Prüfen,,wasserdicht & zugentlastet,,Dach,200,"0,2",,,-1800,Mai,,,,,,,
+1.3.11,,"IP68 Kabelverschraubung M16 (für PE-Kabel Dach, 2. Durchführung)",2,"4,6",6,"9,2",,,,,,,https://www.reichelt.de/de/de/shop/produkt/kabelverschraubung_m16_schwarz_ip68_2_stueck-375251,,,,,,,,,,,,,,,,
+1.3.12,4000,MPPT-Ausgangskabel 35 mm² rot 4 m DIN 72551 / ISO 6722,4,"11,95","6,95","47,8",,,,,,,,,,,,,,,,,,,,,,,
+1.3.13,4000,MPPT-Ausgangskabel 35 mm²  schwarz 4 m ,4,"12,95",,"51,8",,,,,,,https://www.svb.de/de/einadrige-installations-und-fahrzeugleitungen-kupferlitze-1-5-bis-95-0-mm2.html,,,,,,,,,,,,,,,,
+1.3.14,,"K2 TerraGrif / Erdungsklemmen passend zu BasicRail und Modulrahmen
+Erdungsklemme für 16-mm²-Leiter oder geeigneter Sammelpunkt",,,,,,,,,,,https://www.svb.de/de/einadrige-installations-und-fahrzeugleitungen-kupferlitze-1-5-bis-95-0-mm2.html,,,,,,,,,,,,,,,,
+1.3.15,,zentrale PE-/Potentialausgleichsschiene,1,,,,,,,,,,,"PV-Rahmen / K2-Schienen
+        │
+        │ 6 mm² Cu gn/ge
+        ▼
+Dach-PA-Sammelpunkt
+        │
+        │ 6 mm² Cu gn/ge
+        ▼
+
+ZENTRALE PE-/PA-SCHIENE INNEN
+",,,,,,,,,,,,,,,
+1.3.16,,SpelsbergPE-/PV-Potentialausgleich Abzweigkasten Abox Pro 160-16mm²/sw 41602001,1,"35,47","5,87","41,34",,,,,0,Prüfen,https://www.metro.de/marktplatz/product/08e480e5-e9b9-44b5-810b-c9e6af30e274?utm_source=chatgpt.com,Modulrahmen → Erdungspunkt,,Dach,300,"0,3",,,-1335,Sep,,,,,,,
+1.3.17,,MC4 Crimpkontakte + Aderendhülsen Set,1,15,,15,,,,,0,Prüfen,,,,Werkstatt,100,"0,1",,,-900,Okt,,,,,,,
+1.3.18,,"PV-Halterunge K2 Systems BasicRail 22, Länge : 5.95m",4,"33,32",134,"267,28",,,,,,,https://www.borchert-green.shop/products/basicrail-22-2004276?variant=48236508512591&country=DE&currency=EUR&utm_source=chatgpt.com,anfragen lieferkosten: https://schwabensolar.com/ ,,,,,,,,,,,,,,,
+1.3.19,,"PV Haterung K2 Systems K2 Universal-Modulendklemme Clamp EC 25-40 mm, schwarz eloxiert, 2004545 ",12,"2,13",,"25,56",,,,,,,https://www.mg-solar-shop.de/K2-Systems-K2-Universal-Modulendklemme-Clamp-EC-25-40-mm-schwarz-eloxiert-2004545,16nm 4 pro Modul,,https://www.youtube.com/watch?v=8EptD-JZN9A,,,,,,,,,,,,,
+1.3.20,,"ggf K2 Systems K2 Universal-Modulmittelklemme Clamp MC 25-40 mm, schwarz eloxiert, 2004148",4,"2,13",,"8,52",,,,,,,https://www.mg-solar-shop.de/K2-Systems-K2-Universal-Modulmittelklemme-Clamp-MC-25-40-mm-schwarz-eloxiert-2004148,,,,,,,,,,,,,,,,
+1.3.21,1762×1134×30,Trina Vertex S+ Glas-Glas n-Type TOPCon 450 Wp,5,80,,400,,-1525,-1525,-1525,#REF!,CAD erstellt,https://www.idealo.de/preisvergleich/OffersOfProduct/204137328_-vertex-s-tsm-450neg9r-28-450wp-trina-solar.html,Standardmodul,,Dach,21000,105,,,-363,Jan,,,,,,,
+1.3.22,10000×6×6,"PV String 1: 3 Module in Serie → MPPT 1, H1Z2Z2-K 6 mm², Plus und Minus",1,55,,55,,,,,0,Prüfen,,UV-beständiges Solarkabel- MC4 Steckverbinder,,Dach→Technikraum,500,"0,5",,,-932,Feb,,,,,,,
+1.3.23,10000×6×6,"PV String 2: 2 Module in Serie → MPPT 2, H1Z2Z2-K 6 mm², Plus und Minus.",1,55,,55,,,,,0,Prüfen,,Keine engen Knicke; lieber große Bögen Länge messen,,Dach→Technikraum,500,"0,5",,,-1045,Mrz,,,,,,,
+1.3.24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.3.25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.3.26,400×300×160,PV-Verteilerkasten HERMETICA RN-1x12+1 (Index 2207-01),1,24,,24,,,,,0,,https://www.tme.eu/en/details/epn-2207-01/modular-aparatus-enclosures/elektro-plast-nasielsk/2207-01/,unten/innen nahe MPPTs und nahe Erdungspunkt,,Technikraum,1079,"1,079",,,-405,Nov,,,,,,,
+1.3.27,150×90×60,PV Überspannungsschutz DC CITEL DS50PV-1000,2,80,,160,,,,,0,Prüfen,,Nah am Dacheintritt-zwischen + und - Erdung zum Massepunkt,,Technikraum,300,"0,6",,,-2325,Jun,,,,,,,
+1.3.28,,"K2 TerraGrif QL, 2004231",5,"1,75",,"8,75",,,,,,,https://www.mg-solar-shop.de/K2-Systems-K2-TerraGrif-QL-2004231,,,,,,,,,,,,,,,,
+1.3.29,,PV DC-Trennschalter 1000V / 32A,2,25,,50,,,,,0,Prüfen,,Auslegung Leerlaufspannung (Voc) bei Kälte prüfen.,,Technikraum,300,"0,6",,,-1902,Jul,,,,,,,
+1.3.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.3.31,,"Klauke 5R8 Rohrkabelschuh 35 mm² / M8, für Lynx-Seite Ausgangskabel)",8,"1,27",,"10,16",,,,,,,https://www.elektromax24.de/klauke-5r8-rohrkabelschuh-ohne-sichtloch-35qmm-m8-verzinnt,,,,,,,,,,,,,,,,
+1.3.32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.3.33,270×220×121,Vitron SmartSolar MPPT 250/60,2,330,,660,24,1,"52,8","26,4","26,4",CAD erstellt,,Auslegung auf ~14,,Technikraum,4300,"8,6",,,-1785,Aug,,,,,,,
+1.3.34,,Victron MEGA-fuse 80A / 80V CIP138080020 DC zwischen MPPT und 48 V-Batteriesystem/Lynx,2,"7,06","7,5","14,12",,,,,,,https://www.fraron.de/einbauzubehoer/sicherungselemente/victron-mega-sicherung-80a-80v-fuer-12v-24v-48v-batteriesysteme-1-stueck-cip138080020/a-85941777/,,,,,,,,,,,,,,,,
+1.3.35,,Victron MEGA-Fuse Halter CIP000100001 ,2,"7,5",,15,,,,,,,https://www.fraron.de/einbauzubehoer/sicherungselemente/victron-sicherungshalter-fuer-mega-sicherung-cip000100001/a-85877465/,,,,,,,,,,,,,,,,
+1.3.36,,"Victron VE.Direct Kabel 1,8 m, ASS030530218",2,12,,24,,,,,,,https://shop4akku.de/ve.direct-cable-1-8m/?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"1476,03",,,,,,,,,0,,,,,,,0,,,-305,Dez,,,,,,,
+,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,Beschriftung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.4,,Ladebooster,,,,,,,,,0,Übergang Fahrerhaus zu Koffer,,,,,,0,,,,,,,,,,,
+1.4.1,138.1×124.4×53,Victron Orion-Tr Smart 24/48 ,2,160,,320,1,,,,0,CAD erstellt,,,,Technikraum,,0,,,,,,,,,,,
+,,Beschriftung,,,,,,,,,,,,"2x parallel, Lichtmaschine prüfen: 24 V, A-Leistung, Typenschild, Dauerlastfähigkeit + Lichtmaschinen-Temperatursensor / Überwachung + Ladefreigabe über D+ / Klemme 15 / Motorlauf-Signal + Sicherungen je Orion einzeln vorsehen + Kabelquerschnitt neu berechnen; bei 2–4 Geräten reicht 16 mm² je nach Länge wahrscheinlich nicht mehr.
+
+Ein Victron Orion-Tr Smart 24/48 ist in deinem System als Fremd-DC-DC-Lader zu behandeln.
+
+Auch wenn er von Victron ist: Er ist nicht wie MultiPlus/MPPT/Orion XS sauber über Cerbo/DVCC vom REC-BMS strom- und spannungsgeführt. Der Orion-Tr Smart wird über VictronConnect/Bluetooth konfiguriert und besitzt einen Remote-On/Off-Eingang. Genau diesen Remote-Eingang musst du über das REC-BMS freigeben bzw. sperren. Victron beschreibt für den Orion-Tr Smart ausdrücklich die ferngesteuerte Ein-/Ausschaltung über L/H-Pole sowie BMS-Steuerung über den H-Pin.
+
+Saubere Verdrahtung
+
+Ich würde ihn so anschließen:
+
+REC OPTO 1 = Charge Enable
+→ kleines 12-V-Zwischenrelais
+→ potentialfreier NO-Kontakt
+→ Orion-Tr Smart Remote L/H
+
+Also:
+
+BMS erlaubt Laden:
+OPTO 1 aktiv
+Relais zieht an
+NO-Kontakt schließt L-H am Orion
+Orion darf laden
+
+BMS sperrt Laden / BMS aus / Kabelbruch:
+Relais fällt ab
+L-H offen
+Orion aus
+
+
+Keine dicke DC-Leitung mit dem REC schalten
+
+Nicht so:
+
+REC schaltet 48-V-Ausgangsleitung vom Orion
+
+Sondern so:
+
+REC schaltet nur Remote-On/Off
+
+Die DC-Leitungen bleiben normal abgesichert. Der Orion wird über seinen vorgesehenen Steuereingang deaktiviert.
+
+Einstellung am Orion-Tr Smart
+
+Im Orion selbst würde ich einstellen:
+
+Einstellung        Wert
+Modus        Charger Mode / Ladegerät-Modus
+Batterietyp        Lithium / benutzerdefiniert
+Ausgangsspannung Bulk/Absorption        nicht höher als dein Systemziel, also ca. 56,0 V
+Float        ca. 54,4 V oder niedriger
+Remote-On/Off        über REC-Relais
+Engine shutdown detection        nur nutzen, wenn er wirklich an Lichtmaschine/24-V-Fahrzeugnetz hängt
+
+Wichtig: Wenn du die Motorabschaltungserkennung deaktivierst und Zwangsladen aktivierst, warnt Victron, dass der Orion Strom aus der Starterbatterie ziehen kann, auch wenn der Motor nicht läuft.
+
+Einordnung in deine Liste
+
+Diesen Abschnitt würde ich bei dir ergänzen:
+
+11. Fremdlader-Abschaltung
+
+Victron Orion-Tr Smart 24/48:
+- als Fremd-DC-DC-Lader behandeln
+- nicht DVCC-/REC-CAN-geführt
+- Ausgang ca. 8,5 A bei 48 V
+- über REC OPTO 1 + Zwischenrelais am Remote L/H abschalten
+- Fail-safe: Relais offen = Orion aus",,,,,,,,,,,,,,,
+1.4.2,,"Schneider Electric A9N61534 C60H-DC, 2P, C30, 30A DC, Eingang Ladebooster, je Orion einzeln",2,"119,29","5,9","244,48",,,,,0,,https://www.elektromax24.de/Schneider-A9N61534-Leitungsschutzschalter-C60H-DC-2p-30A-C-Charakteristik-C30,"DC-Leitungsschutzschalter auf Hutschiene; 
+Montage nahe 24V-Einspeisung/Fahrerhausseite.Ersetzt MIDI 80A am Eingang Ladebooster. Je Orion einzeln absichern. Kurzschlussstrom am 24V-Abgriff final prüfen.",,Übergang Fahrerhaus zu Koffer / 24V-Eingangsseite Ladebooster,,0,,,,,,,Elektromax24,BESTELLEN / Warenkorb prüfen,"Kaufen / technisch passend, Kurzschlussstrom prüfen",A9N61534,3606480424335
+1.4.3,,"Schneider Electric A9N61532 C60H-DC, 2P, C20, 20A DC, Ausgang Ladebooster, je Orion einzeln",2,"63,8","9,4",137,,,,,0,,https://www.tme.eu/de/details/a9n61532/uberstromausschalter/schneider-electric/,"DC-Leitungsschutzschalter auf Hutschiene; Montage nahe 48V-/Lynx-Seite, weil Rückspeisung aus Batterie/Lynx maßgeblich ist.
+Kurzschlussstrom an 48V-Lynx-Seite final prüfen.
+",,48V-/Lynx-Seite Ladebooster-Ausgang,0,0,,,,,,,TME,BESTELLEN / Warenkorb prüfen,"Kaufen / technisch passend, Kurzschlussstrom prüfen",A9N61532,3606480424311
+1.4.4,,MIDI Sicherungshalter entfällt bei Umstellung auf DC-Sicherungsautomaten,0,0,0,0,,,,,0,"Entfällt, wenn 1.4.2 und 1.4.3 vollständig auf Hutschienen-DC-Sicherungsautomaten umgebaut werden.",,"Stattdessen Hutschienenkasten, Reihenklemmen, Endhalter und Beschriftung ergänzen.",,—,0,0,,,,,,,,NICHT BESTELLEN / entfällt,Entfällt,,
+1.4.5,,DC-Kabel 16mm² Lichtmaschine → Ladebooster,1,30,,30,,,,,0,Prüfen,,kurz halten Plus getrennt,,Motorraum→Technikraum,0,0,,,,,,,,,,,
+1.4.6,,DC-Kabel 16mm² Ladebooster → Lynx ,1,30,,30,,,,,0,Prüfen,,Minus über Shunt Plus getrennt 33 Nm anziehen,,Technikraum,0,0,,,,,,,,,,,
+1.4.7,,Ferritkern Klappferrit 13mm,1,,,,,,,,0,Prüfen,,je Ein- und Ausgang,,Direkt am Gerät,,0,,,,,,,,,,,
+1.4.8,,,,,,0,,,,,0,,,,,,,0,,,,,,,,,,,
+1.4.9,,"761,48",,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.4.10,,Beschriftung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.4.11,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5,,AC Verteilung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.1,,Wechselrichter ,,,,,,,,,0,Busbar für jeden LS?,,maximal 30 cm vom Batterie-Pluspol,,,,0,,,,,,,,,,,
+1.5.1.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.1.7,3000×10×10,"AC-Zuleitung MultiPlus → Verteiler H07RN-F 2,5 mm²",25,"2,2","6,9","61,9",,,,,0,CAD erstellt,https://www.ams-elektro.com/Installationsmaterial/Sonstiges-Installationsmaterial/Kabel-Leitungen/Gummileitungen/Gummischlauchleitung-H07RN-F-3G2-5-m-schwarz::585084.html?utm_source=chatgpt.com&amp;MODsid=5bcahp1hkk6fmouhin1ad3r6nq,flexibel,,Technikraum,400,10,,,,,,,,,,,
+1.5.1.8,,"Aderendhülsen, Ø 2,5 mm², 18 mm, blau, 100er-Pack VT AEHUL 2,5-18",1,"2,25",0,"2,25",,,,,,,https://www.reichelt.de/de/de/shop/produkt/aderendhuelsen_2_5_mm_18_mm_blau_100er-pack-304107?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.5.1.3,485×268×141,Victron MultiPlus-II 48/5000/70-50,1,"646,89",,"646,89",4,30,185,185,185,CAD erstellt,,"VE.Bus.53W Standby, ",,Wohnraum,19000,19,,,,,,,,,,,
+1.5.1.4,18×80×70,"LS-Schalter AC Clean Siemens LS B16, 1-polig, Art. 5SL6116-6",1,"2,9",,"2,9",,,,,0,CAD erstellt,,,,Technikraum,120,"0,12",,,,,,,,,,,
+1.5.1.5,18×80×70,"LS-Schalter AC High-Power Siemens LS B16, 1-polig, Art. 5SL6116-6",1,"2,9",,"2,9",,,,,0,CAD erstellt,,,,Technikraum,120,"0,12",,,,,,,,,,,
+1.5.1.6,18×80×70,"LS-Schalter High-PowerSiemens LS B16, 1-polig, Art. 5SL6116-6",1,"2,9",,"2,9",,,,,0,CAD erstellt,,,,Technikraum,120,"0,12",,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Siemens FI 40A, 30 mA, 2-polig, Typ A, Art. 5SV3314-6",1,"31,9",,"31,9",,,,,,,https://www.reichelt.de/de/de/shop/produkt/fehlerstromschutz-schalter_40_a_30_ma_2_polig-155565?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
+1.5.1.9,340 × 378 × 164,"AC-Verteilerkasten Mureva Feuchtraumverteiler, 1-reihig, Aufputz, IP65",1,"57,8",,"57,8",,,,,0,CAD erstellt,https://www.reichelt.de/de/de/shop/produkt/fehlerstromschutz-schalter_40_a_30_ma_2_polig-155565?utm_source=chatgpt.com,,,Technikraum,1000,1,,,,,,,,,,,
+1.5.1.10,200×50×30,PE-Sammelschiene Elektro-Plast AC Hager KJ02E (18-polig),1,10,,10,,,,,0,CAD erstellt,,,,Technikraum,200,"0,2",,,,,,,,,,,
+1.5.1.11,,Beschriftung,,,,,,,,,0,-,,,,,,0,,,,,,,,,,,
+1.5.1.12,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,-,,,,,,0,,,,,,,,,,,
+,,"819,44",,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.2,,Landstrom,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.2.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.2.2,,Alle Kabel etc. auf 6mm² für 32 A noch kofigurieren!,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.2.3,120×120×80,CEE Landstrom-Einspeisung 230V blau 32A IP44,1,45,,45,,,,,0,CAD erstellt,,"Beschriftung
+ Wechselrichter Eingangslimit. Einstellen: 
+
+10A =2300 W
+16A=3.680 W
+32A=7.360 W",,Aussenwand,"30,12","0,03012",,,,,,,,,,,
+1.5.2.4,,CEE Anschlusskabel H07RN-F 3× 6 mm² Bestellt bei 1.5.1.7,1,35,,35,,,,,0,Prüfen,,,,Technikraum,,0,,,,,,,,,,,
+1.5.2.5,,Zugentlastung / Kabeleinführung IP68 für Flexible Leitung,1,8,,8,,,,,0,CAD erstellt,,,,Technikraum,,0,,,,,,,,,,,
+1.5.2.6,270×220×121,AC-Verteilerkasten Landstrom-Eingang HERMETICA RN-1x12+1 (Index 2207-01),1,24,,24,,,,,0,CAD erstellt,https://www.tme.eu/en/details/epn-2207-01/modular-aparatus-enclosures/elektro-plast-nasielsk/2207-01/,,,Technikraum,1079,"1,079",,,,,,,,,,,
+1.5.2.7,82×36×77,"Landstrom Eingang Schneider Electric Resi9 FI/LS 1P+N, B16, 30 mA, Typ A, 6 kA, Art. R9D01616",1,"37,2",,"37,2",,,,,0,CAD erstellt,https://www.reichelt.de/de/de/shop/produkt/fi_ls-schalter_resi9_1p_n_16a_b-char_30ma_typ_a_6ka-292099?utm_source=chatgpt.com,direkt nach Einspeisung CEE Landstrom 16 A↓FI-LS↓1-0-2 Umschalter Eingang 1↓MultiPlus AC-IN↓MultiPlus AC-OUT-1↓RCD/FI 30 mA Typ A + LS-Verteilung↓AC-Verbraucher,,Technikraum,120,"0,12",,,,,,,,,,,
+1.5.2.8,90×70×65,Überspannungsschutz AC CITEL DS240S-230,1,62,,62,,,,,0,CAD erstellt,,kurze Leitungswege,,Technikraum,90,"0,09",,,,,,,,,,,
+1.5.2.9,,Eaton 1-0-2 Changeover Switch 32 A,1,80,,80,,,,,0,CAD erstellt,,,,,,0,,,,,,,,,,,
+,,Von hieraus weiter zum Multiplus IN,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.5.2.10,,Beschriftung,,,,0,,,,,0,Prüfen,,,,,,0,,,,,,,,,,,
+1.5.2.11,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,Prüfen,,Verbindung zum Massepunkt,,,,0,,,,,,,,,,,
+1.5.2.12,,"291,2",,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3,920 x 520 x 740,Diesel Generrator,,,,,,,,,0,,,,,,154500,0,,,,,,,,,,,
+1.5.3.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.3.2,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.5.3.3,,Diesel Generrator ITC POWER DG7800SEw 6000 W 27.4A 1.3 L/h 13 L Tank ,0,1600,,0,1,-6000,0,0,0,,https://ademax-strom.de/KOMPAK-5500-Watt-Diesel-6100SE-Stromaggregat-Stromerzeuger/NT-6100SE,,,,,,,,,,,,,,,,
+1.5.3.5,,CEE Anschlusskabel H07RN-F 3×2 6 mm² (DG→ AC-Verteilung),1,35,,35,,,,,0,PRÜFEN,,,,,,0,,,,,,,,,,,
+1.5.3.6,,Zugentlastung / Kabeleinführung IP68 für Flexible Leitung,1,8,,8,,,,,0,Prüfen,,,,,,0,,,,,,,,,,,
+1.5.3.7,270×220×121,AC-Verteilerkasten HERMETICA RN-1x12+1 (Index 2207-01),1,24,,24,,,,,0,CAD erstellt,https://www.tme.eu/en/details/epn-2207-01/modular-aparatus-enclosures/elektro-plast-nasielsk/2207-01/,,,Technikraum,1079,"1,079",,,,,,,,,,,
+1.5.3.8,,FI/LS Kombischalter EatonEaton PXK-C32/1N/003-A,1,20,,20,,,,,0,PRÜFEN,,,,,,0,,,,,,,,,,,
+1.5.3.9,,Überspannungsschutz AC CITEL DS240S-230,1,62,,62,,,,,0,PRÜFEN,,,,,,0,,,,,,,,,,,
+1.5.3.10,,Beschriftung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3.11,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3.12,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3.13,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3.14,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.5.3.15,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,149,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,Beschriftung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.6,,DC Verteilung,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.6.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.6.2,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.6.3,290 × 170 × 80,Victron Lynx Power In,1,130,,130,,,,,0,CAD,https://www.svb.de/de/p/victron-lynx-power-in-m10.html,"Zentraler Sammelpunkt Batterie-Zuleitungen, Reihenfolge festlegen: Batterie → Hauptsicherung/Trenner → Lynx Power In → Lynx Shunt → Lynx Distributor/Verbraucher.",,Technikraum,2100,"2,1",,,,,,,,,,,
+1.6.4,290 × 170 × 80,Victron Lynx Distributor (M10) 1 000 A,2,185,,370,,,,,0,CAD,https://www.svb.de/de/p/victron-lynx-distributor-m10.html,DC-Sammelschiene mit Sicherungsüberwachungs LEDs.,,Technikraum,2300,"4,6",,,,,,,,,,,
+1.6.5,190x180x80,Lynx Shunt VE.Can M10,1,"399,95",,"399,95",,,,,0,CAD,https://www.svb.de/de/p/victron-lynx-shunt-ve-can-m10.html,zentraler SOC-Shunt (Minuspfad),,Technikraum,1400,"1,4",,,,,,,,,,,
+1.6.6,,"Victron Battery Switch 600A 
+Victron selbst hat den Battery Switch ON/OFF 275 A, geeignet bis 48 V. Einen Victron-600-A-Schalter sehe ich so nicht als Standardprodukt. Wenn du wirklich 600 A willst, wäre das eher Blue Sea / BEP / Industrie-Hauptschalter, nicht Victron.",1,40,,40,,,,,0,Prüfen,,Batterie-Hauptschalter (Not-Aus),,Technikraum,,0,,,,,,Parallel-Konfiguration via VE.Bus.,,,,,
+1.6.7,2000,DC-Kabel Batterie → Lynx 70 mm² bis 5 m und 120 mm² bei 5–10 m NSGAFÖU 1×70 mm²,2,"23,4","7,8","54,6",,,,,0,Prüfen,,kurze Wege,,Technikraum,,"4,6",,,,,,,,,,,
+1.6.8,2000,DC-Kabel Lynx → MultiPlus 70 mm² bis 5 m und 120 mm² bei 5–10 m NSGAFÖU 1×70 mm²,2,"23,4",,"46,8",,,,,0,Prüfen,,Plus/Minus parallel führen,,Technikraum,,0,,,,,,,,,,,
+1.6.9,,"DC-Sicherung Lynx → MultiPlus Victron MEGA-Sicherung 200A / 80V, CIP138200020",1,"14,06",5,"19,06",,,,,0,Prüfen,https://www.fraron.de/einbauzubehoer/sicherungselemente/victron-mega-sicherung-200a-80v-1-stueck-cip138200020/a-85943788/?utm_source=chatgpt.com,< 30 cm zum Pluspol kein Sicherungshalter nötig,,Technikraum,,0,,,,,,,,,,,
+1.6.10,,LS-Trennschalter Lynx → MPPT,1,25,,25,,,,,0,Prüfen,,zweipolige Trennung für Wartung,,Technikraum,,0,,,,,,,,,,,
+1.6.11,186×130×80,DC-DC Wandler 48V →24V Mean Well SD-1000L-24  40A 960W 2Clear 1Dirty,3,200,,600,24,"1,5","118,8","39,6","39,6",CAD,,"1 x Versorgung Clean/Dirty DC + 1 x Dirty Lastenteilung: Nutze zwei separate Wandler. Einen für die ""sauberen"" Dauerverbraucher (IT, Licht, Cerbo) und einen zweiten für die ""schmutzigen"" Lasten mit hohen Anlaufströmen (Hubbett, Heizung, Pumpe, Trittstufe). Dies erhöht zudem die Ausfallsicherheit: Wenn ein Wandler defekt ist, funktioniert zumindest noch ein Teil des Systems.",,Technikraum,1200,"3,6",,,,,,,,,,,
+1.6.12,,DC/DC Wandler 48V 12 V Mean Well SD-1000L-12 60A 720W,1,245,,245,24,,,,,,,Modellwechsel: 48V-Eingangsversion für 12V-Netz (MaxxFan),,,,,,,,,,,,,,,
+1.6.13,165 × 85 × 39,12V Sicherungsblock Blue Sea Systems ST-5026,1,60,,60,,,,,0,Prüfen,https://www.yachtzubehoer-nordsee.de/products/fuse-block-st-blade-12-cir-no?variant=44618706092297&country=DE&currency=EUR&utm_source=chatgpt.com,saubere Abgänge nach Orion,,Technikraum,0,0,,,,,,,,,,,
+1.6.14,,DC-Sicherungshalter MIDI 30–150A,2,"9,9",,"19,8",,,,,0,Prüfen,,DC-Abgänge,,Technikraum,120,"0,24",,,,,,,,,,,
+1.6.15,,MIDI Sicherungen Sortiment 30–150A,1,18,,18,,,,,0,Prüfen,,abgestuft je Verbraucher,,Technikraum,300,"0,3",,,,,,,,,,,
+1.6.16,,PE Kabel zum Hauptsammelpunkt PE schon bestellt bei Erdungspunkt,0,,,0,,,,,0,Prüfen,,,,Technikraum,,0,,,,,,,,,,,
+1.6.17,,"2028,21",,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.6.18,,Beschriftung,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.6.19,,Elektrische Prüfung / Dokumentation,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.7,,DC Verbraucher Clean,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.7.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.7.2,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.7.3,,Ferritkern Klappferrit 13 mm (Leistungsleitungen),1,,,,,,,,0,,,,,Direkt vor Verbraucher,,0,,,,,,,,,,,
+1.7.4,78 x 154 x 48,48V Victron Cerbo GX MK2,1,"184,83",,"184,83",24,3,"79,2","79,2","79,2",CAD,,"Check mit claude 
+Cerbo GX MK2 - Vollstaendige Konfiguration
+48 V LiFePO4  ·  REC 16S/2Q Universal CAN BMS  ·  Victron MultiPlus-II 48/5000/70-50
+
+
+================================================================
+1. GRUNDPRINZIP  (bestaetigt)
+================================================================
+
+Jede Ladequelle muss entweder
+
+  a) ueber Victron DVCC / Cerbo regelbar sein
+
+oder
+
+  b) ueber REC OPTO1 / Remote-Eingang sicher abschaltbar sein
+
+
+Wichtig:
+
+  Victron DVCC regelt nur Victron-Geraete, die DVCC unterstuetzen.
+
+  DVCC-regelbar:
+    - MultiPlus-II Ladegeraet ueber VE.Bus
+    - SmartSolar MPPTs ueber VE.Direct / VE.Can
+    - Orion XS, falls verwendet
+
+  NICHT DVCC-regelbar:
+    - Orion-Tr Smart 24/48
+    - Fremd-DC-DC-Lader
+    - externe Lichtmaschinenregler
+    - externe Netzladegeraete direkt an Batterie
+
+
+Victron-Warnung:
+
+  Cerbo GX NICHT an AC-Out des MultiPlus versorgen.
+
+  Grund:
+    Bei Blackstart, Ueberlast, Niederspannungsabschaltung,
+    Temperaturabschaltung oder ausgeschaltetem MultiPlus kann ein
+    Deadlock entstehen.
+
+  Richtig:
+    Cerbo direkt aus der DC-Seite versorgen.
+
+  Moeglich:
+    - direkt aus 48 V DC, da Cerbo GX MK2 8-70 V DC akzeptiert
+    - oder ueber sauberen DC/DC-Wandler 48 V -> 12 V
+
+  Wichtig:
+    Versorgung immer aus Clean-DC-Kreis, sauber abgesichert,
+    niemals ueber AC-Out des MultiPlus.
+
+
+Ladequelle                     Regelung via DVCC      Zusatz erforderlich
+---------------------------------------------------------------------------
+MPPT 1 + 2  VE.Direct          ja                     keiner
+MultiPlus-II  VE.Bus           ja                     keiner
+Orion-Tr Smart 24/48           nein                   REC OPTO1 + Relais Pflicht
+Lichtmaschine ueber Orion-Tr   nein                   REC OPTO1 + Relais Pflicht
+Generator an AC-IN MultiPlus   ja, ueber MultiPlus    externer AC-Umschalter noetig
+Externes Netzladegeraet        nein                   REC OPTO1 + Relais Pflicht
+
+
+Hinweis Generator:
+
+  Generator darf nicht als separates Batterie-Ladegeraet direkt an
+  die Batterie gehen.
+
+  Richtig:
+    Generator AC-seitig auf den AC-IN des MultiPlus fuehren.
+    Dann laedt der MultiPlus die Batterie und wird ueber REC / DVCC
+    begrenzt.
+
+  Da der MultiPlus-II nur einen AC-IN hat, muessen Landstrom und
+  Generator ueber einen externen, elektrisch/mechanisch verriegelten
+  Umschalter auf diesen einen AC-IN gefuehrt werden.
+
+
+================================================================
+2. KABEL / PORTS
+================================================================
+
+Verbindung                     Port Cerbo GX MK2              Kabel / Hinweis
+---------------------------------------------------------------------------
+MultiPlus-II 48/5000           VE.Bus  RJ45                   CAT5/UTP RJ45
+REC 16S/2Q BMS                 VE.Can Port 1                  als BMS-Can 500 kbit/s
+                               bevorzugt, weil Port 1
+                               beim MK2 isoliert ist
+Lynx Shunt VE.Can              VE.Can Port 2                  als VE.Can 250 kbit/s
+MPPT 1  SmartSolar 250/60      VE.Direct Port 1               VE.Direct Kabel
+MPPT 2  SmartSolar 250/60      VE.Direct Port 2               VE.Direct Kabel
+GX Touch 70                    HDMI + USB                     vor Einschalten anschliessen
+Cerbo GX Versorgung            Clean DC                       direkt 48 V oder DC/DC 48->12 V
+Orion-Tr Smart 24/48           kein Cerbo-Port                nur Bluetooth / VictronConnect
+
+
+Wichtig Orion-Tr Smart:
+
+  Der Orion-Tr Smart 24/48 hat keinen VE.Direct-Port und keinen CAN-Port.
+
+  Folge:
+    - nicht in Cerbo Geraeteliste sichtbar
+    - nicht im VRM sichtbar
+    - nicht DVCC-geregelt
+    - keine CCL-Regelung ueber Cerbo
+    - Abschaltung nur ueber Remote L/H moeglich
+    - Remote muss ueber REC OPTO1 + Relais gefuehrt werden
+
+
+Cerbo GX MK2 Grundausstattung:
+
+  - VE.Bus fuer MultiPlus / Quattro
+  - 3x VE.Direct fuer MPPTs / VE.Direct-Geraete
+  - 2x konfigurierbare VE.Can-Ports
+  - HDMI + USB fuer GX Touch
+  - LAN
+  - WLAN / Bluetooth integriert
+
+Fuer 2 MPPTs reichen die VE.Direct-Ports direkt aus.
+Kein USB-VE.Direct-Adapter notwendig.
+
+
+================================================================
+3. CERBO GX MK2 - PORT-ZUORDNUNG  (KRITISCH)
+================================================================
+
+Menue:
+
+  Einstellungen
+    -> Konnektivitaet
+      -> VE.Can
+
+
+Port        Geraet                     Profil setzen              Baudrate
+---------------------------------------------------------------------------
+Port 1      REC 16S/2Q BMS             CAN-bus BMS                500 kbit/s
+Port 2      Lynx Shunt VE.Can          VE.Can                     250 kbit/s
+
+
+Warum so herum:
+
+  VE.Can Port 1 ist beim Cerbo GX MK2 galvanisch isoliert.
+  Deshalb ist Port 1 fuer das externe REC-BMS die sauberere Wahl.
+
+  Lynx Shunt VE.Can kommt auf Port 2 mit VE.Can 250 kbit/s.
+
+
+Wichtig:
+
+  Beide CAN-Ports muessen unterschiedliche Profile haben.
+
+  VE.Can und BMS-Can duerfen niemals auf denselben Bus gelegt werden.
+
+  REC-BMS und Lynx Shunt werden also nicht zusammengesteckt,
+  sondern auf zwei getrennte CAN-Busse gelegt.
+
+
+================================================================
+4. CAN-TERMINIERUNG
+================================================================
+
+Grundregel:
+
+  Jeder CAN-Bus braucht genau 2 Terminierungen mit je 120 Ohm.
+  Eine Terminierung an jedem Busende.
+  Kein Stern-Netz.
+  Keine dritte Terminierung.
+
+
+Bus 1: REC-BMS-CAN 500 kbit/s
+
+Position                         Terminierung
+---------------------------------------------------------------------------
+Cerbo VE.Can Port 1              Victron RJ45 VE.Can-Terminator
+REC-BMS-Seite                    REC-Terminierung nach REC-Anleitung
+
+
+Hinweis REC:
+
+  Wenn das originale passende REC-CAN-Kabel verwendet wird,
+  kann die 120-Ohm-Terminierung im REC-Stecker / DB9-Stecker
+  bereits integriert sein.
+
+  Trotzdem vor Inbetriebnahme messen:
+    Zwischen CAN-H und CAN-L am fertigen Bus ca. 60 Ohm.
+
+
+Bus 2: Lynx VE.Can 250 kbit/s
+
+Position                         Terminierung
+---------------------------------------------------------------------------
+Cerbo VE.Can Port 2              Victron RJ45 VE.Can-Terminator
+Lynx Shunt freie RJ45-Buchse     Victron RJ45 VE.Can-Terminator
+
+
+Wichtig:
+
+  Der Lynx Shunt wird nicht als ""intern fertig terminiert"" eingeplant.
+  Die freie RJ45-Buchse am Ende des VE.Can-Busses bekommt einen
+  Victron VE.Can-Terminator.
+
+  Victron Terminator:
+    ASS030700000
+
+
+Messpruefung Terminierung:
+
+Messung CAN-H zu CAN-L           Bedeutung
+---------------------------------------------------------------------------
+ca. 60 Ohm                       korrekt, zwei Terminierungen vorhanden
+ca. 120 Ohm                      nur eine Terminierung vorhanden
+offen / sehr hoher Wert          keine oder falsche Terminierung
+deutlich unter 60 Ohm            zu viele Terminierungen / Fehler
+
+
+================================================================
+5. BATTERIE-MONITOR / SOC-QUELLE
+================================================================
+
+Nicht auf ""Automatic"" verlassen, wenn mehrere Quellen vorhanden sind.
+
+Menue:
+
+  Einstellungen
+    -> System Setup
+      -> Batteries
+        -> Battery monitor
+
+
+Einstellung                      Wert / Ziel
+---------------------------------------------------------------------------
+Battery monitor                  REC BMS in CAN-bus
+Auto-selected pruefen            muss REC BMS anzeigen
+VE.Bus SoC                       nicht als fuehrende Quelle verwenden
+Lynx Shunt                       nur Monitoring, nicht fuehrende SoC-Quelle
+DC System Monitor                Lynx Shunt, falls fuer DC-Gesamtstrom genutzt
+
+
+Begruendung:
+
+  Das REC BMS kennt Zellspannungen, Zelltemperaturen, Ladefreigabe,
+  Entladefreigabe und BMS-Grenzen.
+
+  Der Lynx Shunt kann sehr gute Strommessung liefern, ist aber nicht
+  die fuehrende BMS-Quelle fuer Lade-/Entladefreigaben.
+
+  Fuehrend fuer Batterie und SoC:
+    REC BMS in CAN-bus
+
+
+================================================================
+6. DVCC / CHARGE CONTROL
+================================================================
+
+Menue:
+
+  Einstellungen
+    -> System Setup
+      -> Charge Control
+        -> DVCC
+
+
+Parameter                         Einstellung
+---------------------------------------------------------------------------
+DVCC                              EIN
+Controlling BMS                   REC BMS
+SVS  Shared Voltage Sense         EIN
+STS  Shared Temperature Sense     EIN
+SCS  Shared Current Sense         AUS
+System charge current limit       140 A
+Limit managed battery voltage     AUS
+MultiPlus-II Charger Limit        max. 70 A
+AC input current limit            16 A bei CEE 16 A
+
+
+Erklaerung:
+
+  REC sendet via CAN:
+    - CVL  Charge Voltage Limit
+    - CCL  Charge Current Limit
+    - DCL  Discharge Current Limit
+
+  Cerbo / DVCC gibt diese Werte an kompatible Victron-Geraete weiter.
+
+  DVCC wirkt auf:
+    - MultiPlus-II Ladegeraet
+    - SmartSolar MPPT 1
+    - SmartSolar MPPT 2
+    - Orion XS, falls vorhanden
+
+  DVCC wirkt NICHT auf:
+    - Orion-Tr Smart
+    - Fremdlader
+    - externe Lichtmaschinenregler
+    - externe Netzladegeraete direkt an Batterie
+
+
+System charge current limit:
+
+  140 A ist ein zusaetzlicher Deckel im Cerbo.
+  Der BMS-Wert aus dem REC bleibt fuehrend.
+
+  Gueltig ist immer der niedrigere Wert aus:
+
+    REC-BMS CCL
+    Cerbo System charge current limit
+
+
+Beispiel:
+
+  REC CCL = 90 A
+  Cerbo Limit = 140 A
+  wirksam = 90 A
+
+  REC CCL = 180 A
+  Cerbo Limit = 140 A
+  wirksam = 140 A
+
+
+SCS:
+
+  SCS bleibt AUS.
+
+  Grund:
+    Bei deinem System ist das REC-BMS die fuehrende managed battery.
+    SCS ist eher fuer Systeme ohne managed battery sinnvoll.
+    Zusaetzlich koennen REC-BMS und Lynx Shunt sonst als
+    unterschiedliche Stromquellen auftreten.
+
+  Daher:
+    SCS nicht blind aktivieren.
+
+
+Limit managed battery charge voltage:
+
+  AUS lassen.
+
+  Grund:
+    Die Ladespannungsgrenze kommt vom REC-BMS via CVL.
+    Keine manuelle Zusatzspannungsgrenze im Cerbo erzwingen,
+    solange REC korrekt arbeitet.
+
+
+================================================================
+7. SYSTEM SETUP
+================================================================
+
+Menue:
+
+  Einstellungen
+    -> System Setup
+
+
+Parameter                         Einstellung / Hinweis
+---------------------------------------------------------------------------
+System name                       z. B. ""Canter 48V REC""
+DC System voltage                 48 V, falls manuell waehlen moeglich
+AC System                         Single Phase 230 V / 50 Hz
+AC input 1 type                   Shore/Grid oder Generator
+AC input 2 type                   nicht vorhanden beim MultiPlus-II
+Input current limit AC1           16 A bei CEE 16 A
+ESS                               AUS
+Display DC Loads                  EIN
+DC System                         EIN, falls verfuegbar
+Battery measurements              REC BMS + Lynx Shunt sichtbar
+VRM Portal                        aktivieren
+VRM Logging                       EIN
+Logging interval                  5 min
+Remote Console                    EIN
+Remote Console Passwort           setzen
+Two-way Control VRM               nur aktivieren, wenn Fernsteuerung gewollt
+Firmware Updates                  aktuelle stabile Version bei Inbetriebnahme
+Zeitzone                          Europe/Berlin
+WiFi                              einrichten
+LAN                               bevorzugt, wenn dauerhaft moeglich
+GX Touch Timeout                  5-10 min
+
+
+Wichtig AC-IN:
+
+  Der MultiPlus-II 48/5000/70-50 hat nur einen AC-IN.
+
+  Daher gibt es kein echtes:
+
+    AC input 2 type = Generator
+
+  Landstrom und Generator duerfen nicht parallel direkt verbunden werden.
+
+  Wenn beide Quellen genutzt werden sollen:
+
+    Landstrom
+        \
+         -> externer verriegelter Umschalter -> AC-IN MultiPlus
+        /
+    Generator
+
+
+AC input current limit:
+
+  Fuer CEE 16 A:
+    16 A
+
+  Fuer schwachen Stellplatz:
+    z. B. 6 A, 8 A oder 10 A
+
+  Fuer Generator:
+    passend zur Dauerleistung des Generators setzen
+
+
+================================================================
+8. RELAY-KONFIGURATION
+================================================================
+
+Cerbo GX MK2 hat 2 programmierbare potentialfreie Relais.
+
+Wichtig:
+
+  Die Cerbo-Relais NICHT direkt fuer 230-V-Lasten im Wohnmobil
+  einplanen.
+
+  Korrekte Planungsregel:
+    Cerbo-Relais nur als Signal- / Steuerkontakt nutzen.
+    Fuer groessere Lasten oder 230 V immer externes Relais,
+    Koppelrelais oder Schuetz verwenden.
+
+
+Relais-Kontaktbelastbarkeit konservativ planen:
+
+  - DC bis 30 V: max. 6 A
+  - DC bis 70 V: max. 1 A
+  - AC nicht fuer direkte 230-V-Lasten im Ausbau verwenden
+
+
+Menue:
+
+  Einstellungen
+    -> Relay
+
+
+Relais        Funktion                  Empfohlene Konfiguration
+---------------------------------------------------------------------------
+Relay 1       Alarm / Notfall           Alarmfunktion
+Relay 2       Reserve / Heizung         nur Hilfssteuerung, nicht Sicherheitslogik
+
+
+Relay 1 Alarm:
+
+  Kann genutzt werden fuer:
+    - BMS Alarm
+    - CAN-Kommunikationsverlust
+    - Ueberspannung
+    - Unterspannung
+    - Uebertemperatur
+    - MultiPlus Fehler
+
+  Aber:
+    Cerbo-Alarmrelais ersetzt keine BMS-Abschaltung.
+
+
+Relay 2 Batterieheizung:
+
+  Nur als Komfort- oder Hilfssteuerung verwenden.
+
+  Sicherheitsrelevante Heizfreigabe besser ueber:
+    REC OPTO2
+    externe Thermostatlogik
+    eigene Sicherung
+    eigenes Lastrelais
+    Temperatursicherung
+
+  Laden unter 15 °C bleibt durch REC-BMS gesperrt.
+
+
+================================================================
+9. NETZWERK / VRM / REMOTE
+================================================================
+
+Menue:
+
+  Einstellungen
+    -> Allgemein
+    -> Konnektivitaet
+    -> VRM Online Portal
+
+
+Parameter                         Einstellung
+---------------------------------------------------------------------------
+WiFi-Netzwerk                     Heimnetz / Router einrichten
+LAN-Kabel                         bevorzugt, falls moeglich
+VRM-Portal                        aktivieren
+VRM Installations-ID              notieren
+VRM-Logging                       EIN
+Logging interval                  5 min
+Remote Console                    EIN
+Remote Console Passwort           starkes Passwort setzen
+Two-way Control VRM               nur aktivieren, wenn Fernsteuerung gewollt
+Zeitzone                          Europe/Berlin
+Zugriffsschutz                    Pflicht
+
+
+Orion-Tr Smart:
+
+  Erscheint nicht im VRM.
+
+  Monitoring:
+    nur ueber VictronConnect App direkt via Bluetooth.
+
+  Keine Cerbo-Kurven.
+  Keine VRM-Kurven.
+  Keine DVCC-Regelung.
+
+
+================================================================
+10. ALARM-SCHWELLWERTE
+================================================================
+
+Hinweis:
+
+  Zellbasierte Schutzwerte kommen aus dem REC-BMS.
+  Cerbo-Alarme sind zusaetzliche Ueberwachung, nicht primaerer Schutz.
+
+
+Alarm                               Schwelle / Verhalten
+---------------------------------------------------------------------------
+DC Batteriespannung Warnung         46 V
+DC Batteriespannung kritisch        44 V
+DC Batteriespannung hoch            58 V
+Zelltemperatur hoch                 ueber REC-BMS, z. B. 55 °C
+CAN-Kommunikation verloren          sofort kritisch melden
+MultiPlus Ueberlast                 sofort melden
+AC-Eingang verloren                 niedrig / Info
+BMS Alarm via CAN                   kritisch
+
+
+Wichtig CAN-Verlust:
+
+  Nicht formulieren als:
+    ""CAN-Verlust -> CCL wird auf 0 A gesendet""
+
+  Besser:
+    ""CAN-Verlust -> Cerbo / Multi / MPPT muessen BMS-Verbindungsverlust
+     melden und in sicheren Zustand gehen. Ladung darf nicht unkontrolliert
+     weiterlaufen.""
+
+  Grund:
+    Bei CAN-Verlust kommt kein neuer gueltiger CCL-Wert mehr.
+    Deshalb muss das System auf Kommunikationsverlust sicher reagieren.
+
+
+Spannungsalarme:
+
+  46 V und 44 V sind Systemalarme.
+  Die echten Zell-Unterspannungsgrenzen kommen aus dem REC-BMS.
+
+  Cerbo-Spannungsalarme ersetzen keine REC-BMS-Abschaltung.
+
+
+================================================================
+11. FIRMWARE-REIHENFOLGE BEI INBETRIEBNAHME
+================================================================
+
+Schritt     Geraet                       Aktion
+---------------------------------------------------------------------------
+1           Cerbo GX MK2                 aktuelle stabile Firmware einspielen
+2           MultiPlus-II                 Firmware pruefen / aktualisieren
+3           MPPT 1 + 2                   Firmware via VictronConnect pruefen
+4           REC 16S/2Q BMS               Firmware laut REC-Anleitung pruefen
+5           GX Touch 70                  Update via Cerbo
+
+
+Wichtig:
+
+  Parameter erst nach Firmware-Update final setzen.
+
+  Danach:
+    - alle Einstellungen dokumentieren
+    - Screenshots machen
+    - Export / Backup anlegen, wenn moeglich
+
+  Nach spaeteren Firmware-Updates:
+    - DVCC pruefen
+    - Battery monitor pruefen
+    - CAN-Profile pruefen
+    - Port-Zuordnung pruefen
+    - Ladegrenzen pruefen
+
+
+================================================================
+12. ORION-TR SMART 24/48 - EINSCHRAENKUNGEN  (KRITISCH)
+================================================================
+
+Der Orion-Tr Smart 24/48 hat:
+
+  - keinen VE.Direct-Port
+  - keinen CAN-Port
+  - keine Cerbo-Datenverbindung
+  - keine DVCC-Regelung
+  - keine VRM-Anzeige
+  - keine VE.Smart-Network-Synchronisation fuer DVCC
+
+
+Konsequenz                         Details
+---------------------------------------------------------------------------
+Nicht in Cerbo sichtbar            taucht nicht in Geraeteliste auf
+Nicht in VRM ueberwacht            keine Kurven, kein Strom, keine Spannung
+Nicht DVCC-geregelt                Cerbo kann Strom nicht begrenzen
+Steuerung                          nur ueber Remote L/H
+BMS-Abschaltung                    REC OPTO1 -> Relais -> Remote L/H
+Monitoring                         VictronConnect Bluetooth direkt
+Parallelbetrieb                    elektrisch moeglich, aber ohne Cerbo-Sync
+Dokumentation                      manuell dokumentieren
+
+
+Wichtiger Unterschied:
+
+  Orion XS:
+    DVCC-faehig und im Cerbo/VRM integrierbar, sofern passende Version.
+
+  Orion-Tr Smart:
+    nicht DVCC-faehig und nicht im Cerbo sichtbar.
+
+
+Fuer dein aktuelles Setup:
+
+  Orion-Tr Smart darf nur verwendet werden, wenn der Remote-Eingang
+  ueber REC OPTO1 / Relais sicher abgeschaltet wird.
+
+  Fail-safe:
+    Relais offen = Orion aus.
+
+
+================================================================
+13. WAS NICHT IM CERBO EINGESTELLT WIRD
+================================================================
+
+Diese Parameter gehoeren ins REC-BMS, nicht ins Cerbo.
+
+
+Parameter                          Gehoert wohin
+---------------------------------------------------------------------------
+CAPA = 942 Ah                      REC BMS
+CMAX / CMIN                        REC BMS
+CHAR / BALV / BMIN                 REC BMS
+CHAC / DCHC / MAXC / MAXD          REC BMS
+TMIN 15 °C / TMAX 55 °C            REC BMS
+Precharge-Zeit PRCT                REC BMS
+OPTO1 Ladefreigabe                 REC BMS / Relaislogik
+OPTO2 Heizungsfreigabe             REC BMS / externe Sicherheitslogik
+Shunt-Kalibrierung IOJA / IOFF     REC BMS
+
+
+Fuer dein gespeichertes Batterie-Setup:
+
+  Zellkonfiguration:
+    16S3P
+
+  Zellanzahl:
+    48 Zellen
+
+  BMS-Messgruppen:
+    16 Zellgruppen
+
+  Kapazitaet:
+    942 Ah
+
+  System:
+    ca. 51,2 V nominal
+    ca. 48,2 kWh nominal
+
+  Fuehrendes BMS:
+    REC 16S/2Q Universal CAN
+
+  Konservative Dauergrenze:
+    140 A Laden
+    140 A Entladen
+
+  Wichtig:
+    Stromlimits nicht automatisch wegen 942 Ah hochsetzen.
+    Stromlimits bleiben abhaengig von Sicherung, Schuetzen, Shunt,
+    Kabeln, Temperatur und gewolltem Systemlimit.
+
+
+================================================================
+14. TEMPERATURABHAENGIGE LADEBEGRENZUNG
+================================================================
+
+Diese Logik gehoert ins REC-BMS.
+Cerbo zeigt und verteilt nur die daraus entstehenden CCL-Werte.
+
+
+Zelltemperatur                    Erlaubter Ladestrom
+---------------------------------------------------------------------------
+unter 1 °C                        0 A
+1 bis 4 °C                        15 A
+5 bis 9 °C                        37 A
+10 bis 14 °C                      94 A
+ab 15 °C                          max. 140 A im System
+
+
+Empfehlung fuer dein System:
+
+  Unter 15 °C Zelltemperatur:
+    keine Batterieladung
+
+  Wiederfreigabe:
+    ab ca. 17 °C durch Hysterese
+
+  REC TMIN:
+    15 °C
+
+  Hysterese:
+    ca. 2 °C
+
+  Max. Dauerladestrom:
+    140 A
+
+  Max. Dauerentladestrom:
+    140 A
+
+
+Wichtig:
+
+  Die Werte muessen im REC so umgesetzt werden, dass via CAN
+  der passende CCL-Wert an Cerbo / DVCC gemeldet wird.
+
+  Cerbo selbst erzeugt diese Temperatur-Ladekurve nicht.
+
+
+================================================================
+15. INBETRIEBNAHME-PRUEFSEQUENZ
+================================================================
+
+Erst wenn diese Pruefungen bestanden sind, ist die Cerbo-Seite sauber.
+
+
+Schritt     Pruefung                         Soll / Erwartung
+---------------------------------------------------------------------------
+01          Geraeteliste Cerbo               REC BMS erscheint mit Name
+02          REC-Batterieseite                Spannung, Strom, SoC plausibel
+03          Batteriespannung                 max. ca. +/-0,1 V zum Multimeter
+04          Ruhestrom                        plausibel, nahe 0 A bei Standby
+05          SoC-Quelle                       zeigt REC BMS, nicht VE.Bus
+06          CVL                              kommt vom REC via CAN
+07          CCL bei Zelltemp. > 15 °C        ca. 140 A
+08          DCL                              ca. 140 A
+09          Temperatur-Sperrtest             Sensor kuehlen -> CCL sinkt / 0 A
+10          CAN-Kabeltest REC                CAN abziehen -> BMS-Fehler
+11          MPPT folgt DVCC                  Ladeleistung wird begrenzt
+12          MultiPlus folgt DVCC             max. 70 A Charger, weiter BMS-begrenzt
+13          Orion-Tr Remote-Test             OPTO1 offen -> Orion aus
+14          Transferschalter-Test AC         Landstrom weg -> Inverterbetrieb
+15          FI-Test Landstrom                FI loest aus, Reset moeglich
+16          VRM pruefen                      Daten online, Logs sichtbar
+17          Remote Console                   via LAN / WiFi erreichbar
+18          Relay-Test                       Alarmrelais schaltet bei Fehler
+19          Terminierung messen              je CAN-Bus ca. 60 Ohm
+20          Precharge pruefen                Systemseite erreicht Sollwert vor Schuetz
+21          Notabschaltung pruefen           BMS kann Ladequellen sicher stoppen
+
+
+Wichtig:
+
+  Tests zuerst mit kleiner Last und kleinem Ladestrom durchfuehren.
+
+  Danach erst kontrolliert hochfahren.
+
+  Niemals direkt mit voller PV-, Generator- oder Inverterleistung starten.
+
+
+================================================================
+16. SCHNELL-UEBERSICHT - FINALE EINSTELLUNGEN
+================================================================
+
+Parameter                          Einstellung
+---------------------------------------------------------------------------
+Cerbo Modell                       Cerbo GX MK2
+VE.Can Port 1                      BMS-Can / CAN-bus BMS 500 kbit/s
+VE.Can Port 1 Geraet               REC 16S/2Q BMS
+VE.Can Port 2                      VE.Can 250 kbit/s
+VE.Can Port 2 Geraet               Lynx Shunt VE.Can
+CAN-Terminator REC-Bus             Cerbo + REC-Seite
+CAN-Terminator Lynx-Bus            Cerbo + Lynx-Seite
+Battery monitor                    REC BMS in CAN-bus
+Controlling BMS                    REC BMS
+DVCC                               EIN
+SVS                                EIN
+STS                                EIN
+SCS                                AUS
+System charge current limit        140 A
+MultiPlus-II Charger Limit         70 A
+AC input current limit             16 A bei CEE 16 A
+Limit managed battery voltage      AUS
+ESS                                AUS
+DC System voltage                  48 V
+Display DC Loads                   EIN
+Remote Console                     EIN + Passwort
+VRM Logging                        EIN, 5 min
+Relay 1                            Alarm
+Relay 2                            Reserve / Heizung nur Hilfssteuerung
+Orion-Tr Smart                     kein Cerbo-Port, kein DVCC, kein VRM
+Orion-Tr Abschaltung               REC OPTO1 -> Relais -> Remote L/H
+Generator                          nur ueber AC-IN MultiPlus
+AC-IN 2                            nicht vorhanden beim MultiPlus-II
+Landstrom / Generator              externer verriegelter Umschalter noetig
+
+
+================================================================
+17. WICHTIGE NICHT-VERHANDELBARE PUNKTE
+================================================================
+
+1. REC-BMS ist fuehrend.
+
+2. Cerbo / DVCC verteilt nur die vom REC kommenden Grenzwerte.
+
+3. Alle Ladequellen ohne DVCC muessen ueber REC OPTO1 / Remote
+   sicher abschaltbar sein.
+
+4. Cerbo niemals ueber AC-Out des MultiPlus versorgen.
+
+5. VE.Can und BMS-Can niemals auf denselben Bus legen.
+
+6. Pro CAN-Bus genau zwei Terminierungen.
+
+7. MultiPlus-II hat nur einen AC-IN.
+   Generator und Landstrom brauchen externen Umschalter.
+
+8. Cerbo-Relais nicht fuer direkte 230-V-Lasten verwenden.
+
+9. Orion-Tr Smart ist nicht Cerbo-/DVCC-/VRM-faehig.
+
+10. SCS bleibt AUS, solange REC-BMS fuehrend ist und Lynx Shunt
+    parallel als Monitoringquelle genutzt wird.
+
+11. Limit managed battery charge voltage bleibt AUS.
+
+12. System charge current limit 140 A ist nur ein zusaetzlicher Deckel.
+    Primaer entscheidet REC-BMS CCL.
+
+13. Laden unter 15 °C Zelltemperatur bleibt gesperrt.
+
+14. Vor Freigabe muessen CVL, CCL, DCL, CAN-Verlust,
+    Temperatur-Sperre, Precharge und Ladequellen-Abschaltung
+    praktisch getestet werden.
+
+
+================================================================
+18. FREIGABESTATUS
+================================================================
+
+Status:
+
+  Diese Konfiguration ist als Cerbo-GX-MK2-Grundkonfiguration
+  fuer das 48-V-REC-/Victron-System plausibel und verwendbar.
+
+Noch nicht automatisch freigegeben sind:
+
+  - konkrete REC-BMS-Parameter
+  - Schuetz- und Precharge-Auslegung
+  - Sicherungswerte
+  - Kabelquerschnitte
+  - Orion-Tr Remote-Relais-Schaltung
+  - Batterieheizungslogik
+  - AC-Umschaltung Landstrom / Generator
+  - finaler Inbetriebnahme-Test
+
+Freigabe erst nach Mess- und Funktionstest.",,Technikraum,300,"0,3",,,,,,,,,,,
+1.7.5,300×250×60,24V Clean 1 Starlink Internet (DC-Kit) 24V 45W standby 130W~ Betrieb Ferritkern ,1,350,,350,16,130,2288,2288,2288,Prüfen,,Betrieb 16h 8h standby ,,Dach/Innen,4500,"4,5",,,,,,,,,,,
+1.7.6,,"24V Clean 1 Victron USB-C Ladegerät Dosen 60 W Bad, Küche, Aussen, Sitzgruppe, Schlafbereich, Garage, Router",7,35,,245,,,,0,0,Prüfen,,,,Küche/Bad/AP,,0,,,,,,,,,,,
+1.7.7,,"24V Clean 1 PekaWay Caravan - USB-C Netzteil, 12/24 V, 100 W, PLA, silber",2,68,,136,,,,,,,https://www.reichelt.de/de/de/shop/produkt/caravan_-_usb-c_netzteil_12_24_v_100_w_metall_silber-367044,,,,,,,,,,,,,,,,
+1.7.8,100x40 20,"24V Clean 2 LED-Panels, + Ferrit",2,80,,160,1,42,"92,4","92,4","46,2",Prüfen,,,,Küche/Kofferraum,,0,,,,,,,,,,,
+1.7.9,,24V Clean 2 Spot + Ferrit,8,7,,56,3,5,"16,5",132,"16,5",CAD,,,,Küche/Bad/AP,,0,,,,,,,,,,,
+1.7.10,3000,24V Clean 2 LED-Stripes 30 m  CRI ≥90 + Ferrit,1,95,,95,0,60,171,0,0,Prüfen,,"Ambient, gedimmt betreiben",,überall,,0,,,,,,,,,,,
+1.7.11,216 × 97 × 40,24V→19 V DC/DC Buck  Bicker DC300WS,1,155,,155,24,"3,5","92,4","92,4","92,4",CAD,,,,Technikraum,,0,,,,,,,,,,,
+1.7.12,,24V→5 V DC/DC Buck Mean Well DDR-60G-5,1,"32,9",,"32,9",24,,,,,,,,,,,,,,,,,,,,,,
+1.7.13,130×130×50,"19V MacBook Air M3 24 GB PC 30W (3,42A=65 W) JPD Ryzon 5 ",1,900,,900,30,20,660,660,660,Prüfen,,,,Arbeitsplatz,3000,3,,,,,,,,,,,
+1.7.14,178×30×115,"12V Victron GX Touch 7"" geht über HandyApp",1,"208,5",,"208,5",24,5,132,132,132,CAD,,,,Wohnraum,300,"0,3",,,,,,,,,,,
+1.7.15,540×325×49,"5 V EIZO FlexScan FLT (FLT-BK), 12V Monitor Neovo ME-2401 18 W, 1920 × 1200, 60Hz, 250 cdm 1000:1, 178 ° / 178 °",2,485,,970,16,6,"211,2","211,2","105,6",CAD,https://geizhals.de/eizo-flexscan-flt-flt-bk-a3372907.html,,,Arbeitsplatz,6000,12,,,,,,,,,,,
+1.7.16,160×110×30,USB-C Router Zyxel NR2301 5G LTE 15 W,0,230,,0,24,15,0,0,396,Prüfen,,,,Technikraum,500,0,,,,,,,,,,,
+1.7.17,,48-V-Eingangssicherung vor dem DC/DC-Wandler,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.7.18,,2 x 24-V-Ausgangssicherung nach dem DC/DC-Wandler,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.7.19,,einzelne Sicherungen für jeden Verbraucher-Kreis,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"3493,23",,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.8,,DC Verbraucher Dirty  alle mit Ferritkern,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.8.1,,Ferritkern Klappferrit 9 mm (Signal/CAN),9,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.8.2,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.8.3,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.8.4,450×150×150,24V Dieselheizung Elektronik + Lüfter 4–5 kW E-Kennzeichnung,1,160,,160,24,20,0,528,528,Prüfen,https://www.vevor.de/diesel-heizung-c_10321/vevor-luft-dieselheizung-standheizung-12-v-5-kw-luftheizung-air-diesel-diesel-standheizung-lufterhitzer-0-12-0-52-l-std-dieselheizung-mit-lcd-display-fernbedienung-air-diesel-heizung-bus-lkw-usw-p_010802970338?adp=gmc&country=DE&utm_source=google&utm_medium=cpc&utm_id=20900060798&ad_group=157668985416&ad_id=686059122856&utm_term=&gad_source=1&gad_campaignid=20900060798&gclid=CjwKCAiA64LLBhBhEiwA-Pxgu0IzVwFXZFslenNU37c7L957heFQTyUlBRi04VMVpuq6QPyIuUTUYRoCJ8oQAvD_BwE,EMV beachten,,Technikraum,6000,6,,,,,,,,,,,
+1.8.5,208×125×105,24V Wasserpumpe SHURFLO Aqua King II  2.1–2.4 bar 4138-131-E65,1,135,,135,24,3,"79,2","79,2","79,2",CAD,,,,Bad,2000,2,,,,,,,,,,,
+1.8.6,1425×550×620 ,"24V Kissmann KT 210/3 210 L 54 L GF, Vitrifrigo Kühlschrank DP2600i 230l (60l GF)  21W/H 631x1344x607",1,1725,,1725,24,12,"633,6","316,8","316,8",CAD,,Dauerbetrieb Kompressor lautsärke,,Innenraum,62000,62,,,,,,,,,,,
+1.8.7,,24V Elektrische Ablassventile ~50W  UPVC-Kugelhahn DN50 mit elektrischem Antrieb A251,1,230,,230,"0,1",50,"5,5","5,5","5,5",,,,,Unterboden,0,0,,,,,,,,,,,
+1.8.8,,24V Elektrische Trittstufen   ~120 W,0,320,,0,"0,05",120,0,0,"6,6",,https://www.amazon.de/SHEUAO-Trittstufe-Elektrisch-Wohnmobiltrittstufe-24V-Singlelayerelectric/dp/B0G9MRWDH6/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=32DJB3NZSR1FX&dib=eyJ2IjoiMSJ9._huhGqSKd5Tw5T-Y-ZjVvUctcDlt9-tMhyhQ7jxfoo0uKjAlchF7BllVm4v38NuRdptnR0BAYsKmyyAqWDaPqKuGca-WTGTexRHIZmmqNX9KfI0f22O0q9ZQxcSecfXyOuVuxsfZW684xfp46MEEeWEigNAQK65mY6BTC17BWxnOunlMv9Tm9cMSCdzHwLDeaFKWEnyMc7fAcP0um7C0X6dSvdr2CvASTBNhb5tWFoMf1EcVV-5PtZB5eNAe8D2GXAdAUXaRRPIpPXSSloxw8-X2bTJBpx5CmyTnXX--_VU.421rBh21aexAKIF3QjkktsHt5u0lBO1tSzVOcmPSEsA&dib_tag=se&keywords=elektrische%2BTrittstufe%2B24V&qid=1768020142&s=automotive&sprefix=elektrische%2Btrittstufe%2B24v%2Cautomotive%2C135&sr=1-3&th=1,,,Aussen,0,0,,,,,,,,,,,
+1.8.9,,24V Hubbett Antrieb ,0,160,,0,"0,1",300,0,0,33,,https://www.dach-shop24.de/velux-rollladenmotor/p-48430.html?gad_source=1&gad_campaignid=21082344467&gclid=CjwKCAiA64LLBhBhEiwA-PxguwGmHq8V6ne96eSPjFfkfI_eC7x5OT8w5ekfsq_wb2pi9_3X9vIePRoCXdgQAvD_BwE,,,Innenraum,0,0,,,,,,,,,,,
+1.8.10,,24V Panik Umfeld Leuchten Labcraft Scenelite SI7,4,160,,640,1,15,66,66,"16,5",,,,,,,,,,,,,,,,,,
+1.8.11,,24V UV-Lampe Pundmann fluviSHIELD,1,350,,350,"0,5",15,"8,25","8,25","8,25",,,,,,,,,,,,,,,,,,
+1.8.12,,24V Füllstandsensoren Grauwasser Gobius Füllstandssensor C Analog,1,400,,400,24,1,"26,4","26,4","26,4",,,,,,,,,,,,,,,,,,
+1.8.13,,24V Füllstandsensoren Wasser Gobius Füllstandssensor C Analog,1,400,,400,24,1,"26,4","26,4","26,4",,,,,,,,,,,,,,,,,,
+1.8.14,,"24V Dashcam VIOFO A229 Pro 2CH 
++HK4 Hardwire-Kit
++ CPL-Filter
++ 256/512 GB High-Endurance SD
+= ca. 370–470 €",1,420,,420,24,2,"52,8","52,8","52,8",,,,,,,,,,,,,,,,,,
+1.8.15,350×350×100,19V Saugroboter Ladestation,0,0,,0,"0,5",40,0,0,22,,,,,Innenraum,3500,0,,,,,,,,,,,
+1.8.16,520×380×250,12V MaxxFan / MaxxAir Dachlüfter ,1,380,,380,8,10,88,88,88,Prüfen,,Berechung Stromverbrauch niedrige Stufen bevorzugen,,Dach,4500,"4,5",,,,,,,,,,,
+1.8.17,,12V Markisen-LED LED Awning Light Gutter 4000K,1,70,,70,2,20,44,44,44,,,,,,,,,,,,,,,,,,
+1.8.18,,12V Türleuchte Fiamma LED Sensor Door Light,1,86,,86,1,20,22,22,22,,,,,,,,,,,,,,,,,,
+1.8.19,,12V Markise + Motoren  Thule Omnistor 5200 extra Netzteil,1,1000,,1000,"0,1",300,33,33,33,,,,,Aussen,0,0,,,,,,,,,,,
+1.8.20,,12V Drucksensoren Telemecanique XMLP006GD21F,1,100,,100,24,1,"26,4","26,4","26,4",,,,,,,,,,,,,,,,,,
+1.8.21,,12V Wassermelder Kemo M158 Wassermelder,6,15,,90,24,1,"158,4","158,4","26,4",,,,,,,,,,,,,,,,,,
+1.8.22,,12V Kamera Caratec CS150LA,1,250,,250,24,2,"52,8","52,8","52,8",,,,,,,,,,,,,,,,,,
+1.8.23,Alarmanlage,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.8.24,,24V Thitronik WiPro III universal Art.-Nr. 100754,1,365,,365,24,"0,2","5,28","5,28","5,28",,,,,,,,,,,,,,,,,,
+1.8.25,,24V Thitronik Pro Finder GPS ,1,480,,480,24,"0,3","7,92","7,92","7,92",,,,,,,,,,,,,,,,,,
+1.8.26,,24V Thitronik Zusatzsirene WiPro III,1,40,,40,,,,,,,,,,,,,,,,,,,,,,,
+1.8.27,,"Thitronik wasserdichten Thitronik-Funk-Magnetkontakte 868 Elektro-/Technikfach außen, Wasser-/Pumpenfach außen, Garage, Außenboxen, Motorhaube",8,90,,720,,,,,,,,,,,,,,,,,,,,,,,
+1.8.28,,"Thitronik Funk-Magnetkontakte 868 3Türen, 2 Fenster,1 Dachfenster",6,60,,360,,,,,,,,,,,,,,,,,,,,,,,
+1.8.29,,Thitronik Handsender WiPro III,1,70,,70,,,,,,,,,,,,,,,,,,,,,,,
+1.8.30,,Thitronik GPS-Antenne pro ,1,110,,110,,,,,,,,,,,,,,,,,,,,,,,
+1.8.31,,12V Thitronik Abschalteinrichtung einfach,1,35,,35,,,,,,,,,,,,,,,,,,,,,,,
+1.8.32,,SIM-Karte / Startguthaben,1,10,,10,,,,,,,,,,,,,,,,,,,,,,,
+1.8.33,,CR2032 Batterie,3,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,2190,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"AC Steckdose, Lotosweiß, System Design",4,"5,99",,,,,,,0,,https://www.reichelt.de/de/de/shop/produkt/schutzkontakt-steckdose_lotosweiss_system_design-331423,,,,,,,,,,,,,,,,
+,,"Rahmen, 1-fach, Lotosweiß",4,"3,7",,,,,,,,,https://www.reichelt.de/de/de/shop/produkt/d-life_rahmen_1-fach_lotosweiss-328804,,,,,,,,,,,,,,,,
+,,"AC Dosen sichtbar HK07 - Klappdeckel-Steckdose, anthrazit",6,"10,5",,,,,,,0,,https://www.reichelt.de/de/de/shop/produkt/hk07_-_klappdeckel-steckdose_erh_beruehrungsschutz_anthrazit-410316,,,,,,,,,,,,,,,,
+,,"Abdeckrahmen 1-fach HK07, anthrazit",6,"3,15",,,,,,,,,https://www.reichelt.de/de/de/shop/produkt/hk07_-_abdeckrahmen_1-fach_anthrazit-410305,,,,,,,,,,,,,,,,
+,,"Abdeckrahmen 3-fach HK07, anthrazit",,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,5996,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9,,AC Verbraucher  alle mit Ferritkern,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.9.2,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+1.9.3,590×598×848,AC High-Power Waschmaschine Siemens iQ7 ,1,0,,0,4,200,880,880,880,,,,,Bad,70000,70,,,,,,,,,,,
+,,AC Dosen unsichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.4,640×600×845,AC High-Power Spülmaschine Siemens SN63EX22CE Warmwasseranschluss 60°,1,630,,630,1,1000,1100,1100,1100,,,,,Küche,52000,52,,,,,,,,,,,
+,,AC Dosen unsichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.5,220×250×150,AC High-Power Wasserkocher 2300 W ,1,0,,0,"0,1",2300,253,253,253,,,,,Küche,1200,"1,2",,,,,,,,,,,
+,,AC Dosen sichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.6,295×510×60,"Gaskocher, AC High-Power Induktionskochfeld Sterling 2800 W Durchschnitt 1400W",1,199,,199,"1,5",,0,0,0,,,,,Küche,9000,9,,,,,,,,,,,
+1.9.7,,AC dirty Küchengeräte (Mixer etc.),1,0,,0,"0,5",200,110,110,110,,,,,Küche,3000,3,,,,,,,,,,,
+,,AC Dosen sichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.8,,AC dirty Sage Kaffeemühle 165 W,1,,,,"0,6",165,"108,9","108,9","108,9",,,,,,,,,,,,,,,,,,
+,,AC Dosen sichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.9,395×488×279,AC dirty Mikrowelle Panasonic NN-GD38,1,200,,200,"0,25",800,220,220,220,,,,,Küche,12700,"12,7",,,,,,,,,,,
+,,AC Dosen unsichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.10,300×200×180,AC dirty Toaster 800 W,1,0,,0,"0,05",800,44,44,44,,,,,Küche,1200,"1,2",,,,,,,,,,,
+1.9.11,,AC High-Power Bügeleisen Philips GC 9660,1,0,,0,"0,05",2200,121,121,121,,,,,Stauraum,5000,5,,,,,,,,,,,
+,,AC Dosen sichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.12,255×160×830,AC clean Lautsprecher DALI Zensor 5 AX und ZIPP,1,0,,0,24,6,"158,4","158,4","158,4",,,,,Wohnraum,16000,16,,,,,,,,,,,
+,,AC Dosen unsichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.13,,AC dirty eigener Kreis ggf. Klima (AC) Truma Saphir Compact Klimaanlage,0,1500,,0,8,640,0,,0,,,,,Innenraum,0,0,,,,,,,,,,,
+,,AC Dosen sichtbar,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,AC AC dirty Dosen sichtbar für Aussenbereich,1,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.9.14,,1029,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.15,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9,,Sonstiges,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.1,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.2,,Ferritkern Klappferrit 13mm (EMV-Entstörung),6,"4,5",,27,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.3,,Ferritkern Klappferrit 9mm (Signalleitungen),4,"3,9",,"15,6",,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.4,300×6×6,VE.Bus Kabel WR (Brückenkabel),1,15,,15,,,,,0,,,,,Technikraum,100,"0,1",,,,,,,,,,,
+1.9.1.5,,CAN-Bus Abschlusswiderstand 120 Ohm,2,5,,10,,,,,0,,,,,Technikraum,10,"0,02",,,,,,,,,,,
+1.9.1.6,,,,,,0,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.7,,,,,,0,,,,,0,,,,,,,0,,,,,,,,,,,
+1.9.1.8,,,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.10,,Sicherheit,,,,,,,,,0,,,,,,,0,,,,,,,,,,,
+1.10.1,,CO₂-Melder Ei Electronics Ei208DW,1,40,,40,24,1,#REF!,#REF!,24,,,,,Wohnraum,,0,,,,,,,,,,,
+1.10.2,,Rauchmelder Ei Electronics Ei650,1,18,,18,24,1,0,0,24,,,,,Wohnraum,,0,,,,,,,,,,,
+1.10.3,,Gaswarner ,1,30,,30,24,1,0,0,24,,,,,Wohnraum,,0,,,,,,,,,,,
+1.10.4,,Feuerlöscher 2 kg ABC oder Schaum,1,30,,30,,,,,0,,,,,,,0,,,,,,,,,,,
+1.10.5,,,,,,0,,,,,0,,,,,,,0,,,,,,,,,,,
+1.10.6,,Beschriftung / Warnhinweise,1,0,,0,,,,,0,,,,,Wohnraum,,0,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2,Innenausbau,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+2.1,,Wände,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,"1545,2430,50",WC/WZ,1,600,,,,,,,0,,https://www.holzland.de,,,,,,,,,,,,,,,,
+,,Türe,1,,,,,,,,0,,https://www.hornbach.de/p/pertura-komplettzarge-cpl-eiche-astig-198-5x61x9-cm-links/12055777/?sourceArt=12055640&trackArticleCrossType=ad_reco_slot_1-MATERIAL_hb,,,,,,,,,,,,,,,,
+,25x62x50 650mm,Eingangstüre Alu Profil Türblatt,2,"25,2",,"50,4",,,,,0,,https://www.elbemetall.de/u-profil-aluminium-3-00-mm,,,,,,,,,,,,,,,,
+,25x62x50x 1900mm,Eingangstüre Alu Profil Türblatt,2,"41,44",,"82,88",,,,,0,,,,,,,,,,,,,,,,,,
+,50x62x50 650mm,Eingangstüre Alu Profil Rahmen,2,"26,74",,"53,48",,,,,0,,,,,,,,,,,,,,,,,,
+,50x62x50 1900mm,Eingangstüre Alu Profil Rahmen,2,"45,94",,"91,88",,,,,0,,,,,,,,,,,,,,,,,,
+,10m,Dichtung,2,105,,210,,,,,0,,https://www.fixxprofile.de/profile/kantenschutz-dichtprofile/kantenschutz-dichtprofile-mit-dichtschlauch-seitlich/601/kantenschutz-dichtprofil-pvc-epdm-mit-dichtung-seitlich-klemmbereich-1-5-3-5mm-selbstklemmend?gad_source=1&gad_campaignid=21595875318&gclid=Cj0KCQiA-NHLBhDSARIsAIhe9X1BCBgiW1IFMJFyzV3wakYXuZFPKr_RccV9e0IORhvav4PvM-TIOfkaAsLvEALw_wcB,,,,,,,,,,,,,,,,
+,,Haustürschloss,1,25,,25,,,,,0,,Hornbach,,,,,,,,,,,,,,,,
+,,Zylinderschloss,1,40,,40,,,,,0,,Hornbach,,,,,,,,,,,,,,,,
+,,Schaniere,3,"10,5",,"31,5",,,,,0,,https://www.amazon.de/Scharniere-T%C3%BCrscharnier-Schwerlast-Kugellager-Edelstahlscharnier/dp/B0BZYQTSCN/ref=sxin_24_sbv_search_btf?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&content-id=amzn1.sym.a08e4f98-c144-4a25-974e-daafa6cd3e96%3Aamzn1.sym.a08e4f98-c144-4a25-974e-daafa6cd3e96&crid=1EZY7FKI9Q2T1&cv_ct_cx=scharniere%2B50kg%2Baussen&keywords=scharniere%2B50kg%2Baussen&pd_rd_i=B0BZYQTSCN&pd_rd_r=daddeb86-eaa6-4f2e-b437-915eee3e6962&pd_rd_w=KgQh2&pd_rd_wg=kOpkW&pf_rd_p=a08e4f98-c144-4a25-974e-daafa6cd3e96&pf_rd_r=WJJ8HS1GKKMQQVWBAR3N&qid=1769299482&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=scharniere%2B50kg%2Baussen%2Caps%2C119&sr=1-1-07652b71-81e3-41f8-9097-e46726928fb7&th=1,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,"585,14",,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+2.2,Innenausstattung,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Gelber Sack Halterung,,,,0,,,,,0,,https://www.hornbach.de/p/muellsackstaender-kunststoff-mit-klappdeckel/10707219/?marketNo=550,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,1900x190,Boden,3,"158,7",,"476,1",,,,,0,,https://www.holzland.de/p/parkett-eiche-stuttgart-landhausdiele-natur-geoelt-rustikal/HL1799898/?pmzr=10135&itemId=7001777198,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+3,Wassser,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+3.1,Einfüllung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Edelstahl-Tankeinfüllstutzen / Wasser / 38 mm,1,"41,9",,"41,9",,,,,0,,https://www.wellenshop.de/tankstutzen-gerade-38-mm-edelstahl-benzin/wasser,,,,,,,,,,,,,,,,
+,,HEOSwater Connector (5251) Universal,3,"7,82",,"23,46",,,,,0,,https://www.wellenshop.de/13-19-38-mm-wasser-und-abwasserschlauch?number=11309,,,,,,,,,,,,,,,,
+,,10x Schlauchschelle Ø 32-50mm Edelstahl ,1,"5,25",,"5,25",,,,,0,,https://www.wellenshop.de/10x-schlauchschelle-oe-32-50mm-edelstahl,,,,,,,,,,,,,,,,
+,,WM aquatec Wasserfilter-Set Mobile Edition,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.2,Frischwassertank,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.3,Ansaugstrecke zur Pumpe,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.4,Pumpe,Absperrhahn,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,SHURflo 50-mesh Pumpenvorfilter,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"SHURflo Trail King 10 / 4009, 12 V, ca. 10,6 l/min, 3,1 bar, Membranpumpe mit Bypass",,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.5,Druckseite / Filter / Wasseraufbereitung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Ionenaustauscher / Enthärter Dusche, Boiler, Gebrauchswasser",,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.6,Kaltwasser-Hauptverteilung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.7,Warmwassererzeugung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.8,Warmwasserverteilung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.9,Warmwasser-Unterverteilung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.10,Kaltwasser-Unterverteilung,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.11,Trink-/Kaffeezweig,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,UV-C-LED-Desinfektion,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,, Aktivkohle ,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Keramikfilter,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.12,Abwasser / Grauwasser,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Waschbecken PP Rohr DN40,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,Küche PP Rohr DN50,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,Dusche PP Rohr DN50,,,,0,,,,,0,,,,,,,,,,,,,,,,,,
+,,Spülmaschine PP Rohr DN50,,,,,,,,,0,,https://www.amazon.de/WOLFBOX-R%C3%BCckfahrkamera-IPS-Touchscreen-Loop-Aufnahme-Park%C3%BCberwachung/dp/B0811Q28N6?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2RKZLBZ7DLPXP&dib=eyJ2IjoiMSJ9.zL0vuVgtcJppJdYhq_LEev6NaEgdE25tQinkjv9y6Kh7BxvIUGqOj6AcomjXuar4ync9bvSfUmkmrVUIq6AcYYRYlkvPxSzPCvz9cHsbJNoiqxfNt4DAX-un1cniRGNszHdVx9oksMMWRqLczsW48WbP73Lt90EgYOvJvjpiUNhal7nHJ1sMPBsDuonEmYT7YCtDp38cByEzNL0dXXOZ3h_gnUhgz18yD7nsgY99f4o.HgRQ4JjP4hNaMNDfjGGZNUHMJAoHY7gHJ2-u0GQ3C4o&dib_tag=se&keywords=wolfbox%2Bg840&qid=1748153286&sprefix=wolfbox%2Bg840%2Caps%2C138&sr=8-4&th=1&linkCode=sl1&tag=michiundlaura-21&linkId=8993e8bda3e895e002225b707d3e8a45&language=de_DE&ref_=as_li_ss_tl,,,,,,,,,,,,,,,,
+,,Waschmaschine PP Rohr DN50,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,Ablassrohr PVC DN50 ,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3.14,Wasser Zubehör,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,400 × 500 × 220,Spühlbecken,1,120,,120,,,,,0,,https://anw-home.com/products/handmade-single-bowl-kitchen-sink-40x50?srsltid=AfmBOoraUZeO8CQe1gPrLi3SZH2ihSroek2zbFr40XrGqtd93hurB6m3,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,0,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3,Werkzeug,"Proxxon MicroClick MC 5, 1–5 Nm, 1/4"", 23347 1–5 Nm",1,"57,85",,"57,85",,,,,,,"https://www.bueromarkt-ag.de/drehmomentschluessel_proxxon_microclick_mc_15,p-23345,l-94511215,pd-b2c.html?vpid=91c07eec61374ca448ffdda4ad4910fe",,,,,,,,,,,,,,,,
+,,"Proxxon Industrial MicroClick MC 30 23349 Drehmomentschlüssel mit Umschaltknarre 1/4"" (6.3 mm) 6 - 30 Nm ",1,"49,86",,"49,86",,,,,,,https://www.voelkner.de/index.php?mp=products&file=info&ref=19&products_id=161444&offer=320b9d498f6da212164b20defa87f6fb&utm_source=idealo&utm_medium=CPC&utm_campaign=C59486&products_model=C59486&utm_content=intern&context=ve,,,,,,,,,,,,,,,,
+,,Kabelschneider bis mindestens 16 mm² Cu Knipex 95 12 165 ,1,"25,48",,"25,48",,,,,,,"https://www.bueromarkt-ag.de/kabelschere_knipex_95_12_165_bis_50_mm2,p-9512165,l-google-prd,pd-b2c.html?utm_source=chatgpt.com",,,,,,,,,,,,,,,,
+,,HIKMICRO Mini2Plus V2,1,"235,99",,"235,99",,,,,,,https://www.idealo.de/preisvergleich/OffersOfProduct/205343313_-mini2-plus-v2-hikmicro.html,,,,,,,,,,,,,,,,
+,,Hydraulische Presszange Crimpzange 4-70 mm² Kabelschuhzange ,1,47,,,,,,,,,https://www.amazon.de/dp/B07VBMMDDT?linkCode=ssc&tag=ingostipps-21&creativeASIN=B07VBMMDDT&asc_item-id=amzn1.ideas.32EYNK8RV4JZF&ref_=aip_sf_list_spv_ofs_mixed_d_asin&th=1,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,Elektro,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,"Edelstahl Drucktaster gewölbt 19mm Durchmesser I Mit einer Ring LED in Grün Maße: 2,8x0,5mm Pin s 250V 3A I Vandalismussicher nach dem IP65 Standard ",,"3,2",15,,,,,,,,https://www.it-tronics.de/lumonic-edelstahl-drucktaster-gewoelbt-19mm-durchmesser-i-mit-einer-ring-led-in-gruen-masse-2-8x0-5mm-pin-s-250v-3a-i-vandalismussicher-nach-dem-ip65-standard/it-008379000061,,,,,,,,,,,,,,,,
+,,"Lumonic Edelstahl Druckschalter erhaben 19mm Durchmesser I Mit einer Ring LED in Grün Maße: 2,8x0,5mm Pin s 250V 3A I Vandalismussicher nach dem IP65 Standard ",,"3,2",,,,,,,,,https://www.it-tronics.de/lumonic-edelstahl-druckschalter-erhaben-19mm-durchmesser-i-mit-einer-ring-led-in-gruen-masse-2-8x0-5mm-pin-s-250v-3a-i-vandalismussicher-nach-dem-ip65-standard/it-008380000061?utm_source=chatgpt.com,,,,,,,,,,,,,,,,
